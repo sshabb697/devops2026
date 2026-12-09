@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" width="1200" height="530" role="img" aria-labelledby="t">
+<title id="t">Blob access tiers hot, cool, cold, archive and a lifecycle management rule</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="530" fill="#FFFFFF"/>
+<rect x="30" y="30" width="270" height="150" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="165.0" y="79.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="165.0" dy="0">Hot</tspan></text>
+<text x="165.0" y="106.94999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="165.0" dy="0">Frequent access</tspan></text>
+<text x="165.0" y="126.74999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="165.0" dy="0">Online · milliseconds</tspan></text>
+<text x="165.0" y="146.54999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="165.0" dy="0">Highest storage cost</tspan></text>
+<rect x="320" y="30" width="270" height="150" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="455.0" y="79.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="455.0" dy="0">Cool</tspan></text>
+<text x="455.0" y="106.94999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="455.0" dy="0">Infrequent access</tspan></text>
+<text x="455.0" y="126.74999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="455.0" dy="0">Keep ≥ 30 days</tspan></text>
+<text x="455.0" y="146.54999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="455.0" dy="0">Online · milliseconds</tspan></text>
+<rect x="610" y="30" width="270" height="150" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="745.0" y="79.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="745.0" dy="0">Cold</tspan></text>
+<text x="745.0" y="106.94999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="745.0" dy="0">Rare access</tspan></text>
+<text x="745.0" y="126.74999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="745.0" dy="0">Keep ≥ 90 days</tspan></text>
+<text x="745.0" y="146.54999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="745.0" dy="0">Online · milliseconds</tspan></text>
+<rect x="900" y="30" width="270" height="150" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1035.0" y="79.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="1035.0" dy="0">Archive</tspan></text>
+<text x="1035.0" y="106.94999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1035.0" dy="0">Keep ≥ 180 days</tspan></text>
+<text x="1035.0" y="126.74999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1035.0" dy="0">OFFLINE: rehydrate first</tspan></text>
+<text x="1035.0" y="146.54999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1035.0" dy="0">up to 15 h (standard)</tspan></text>
+<path d="M40,215 L1160,215" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<text x="600" y="205" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#107C10" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="600" dy="0">Storage cost per GB goes DOWN  →</tspan></text>
+<path d="M40,255 L1160,255" fill="none" stroke="#C50F1F" stroke-width="3" marker-end="url(#ah-red)" stroke-linejoin="round"/>
+<text x="600" y="245" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#C50F1F" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="600" dy="0">Read / access cost and latency go UP  →</tspan></text>
+<rect x="30" y="300" width="1140" height="205" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="286" width="404.70000000000005" height="28" rx="14" fill="#00786B"/>
+<text x="248.35000000000002" y="305" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="248.35000000000002" dy="0">Lifecycle management rule — runs daily, no code</tspan></text>
+<path d="M90,420 L1110,420" fill="none" stroke="#00786B" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="120" cy="420" r="11" fill="#FFFFFF" stroke="#00786B" stroke-width="4"/>
+<text x="120" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="120" dy="0">Day 0</tspan></text>
+<rect x="45.0" y="447.0" width="150" height="30" rx="15.0" fill="#C04E0C" stroke="#C04E0C" stroke-width="1.5"/>
+<text x="120" y="467.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="120" dy="0">upload · Hot</tspan></text>
+<circle cx="360" cy="420" r="11" fill="#FFFFFF" stroke="#00786B" stroke-width="4"/>
+<text x="360" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="360" dy="0">30 days</tspan></text>
+<rect x="285.0" y="447.0" width="150" height="30" rx="15.0" fill="#0078D4" stroke="#0078D4" stroke-width="1.5"/>
+<text x="360" y="467.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="360" dy="0">→ Cool</tspan></text>
+<circle cx="600" cy="420" r="11" fill="#FFFFFF" stroke="#00786B" stroke-width="4"/>
+<text x="600" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="600" dy="0">90 days</tspan></text>
+<rect x="525.0" y="447.0" width="150" height="30" rx="15.0" fill="#243A5E" stroke="#243A5E" stroke-width="1.5"/>
+<text x="600" y="467.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">→ Cold</tspan></text>
+<circle cx="840" cy="420" r="11" fill="#FFFFFF" stroke="#00786B" stroke-width="4"/>
+<text x="840" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="840" dy="0">180 days</tspan></text>
+<rect x="765.0" y="447.0" width="150" height="30" rx="15.0" fill="#605E5C" stroke="#605E5C" stroke-width="1.5"/>
+<text x="840" y="467.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="840" dy="0">→ Archive</tspan></text>
+<circle cx="1080" cy="420" r="11" fill="#FFFFFF" stroke="#00786B" stroke-width="4"/>
+<text x="1080" y="372" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="1080" dy="0">365 days</tspan></text>
+<rect x="1005.0" y="447.0" width="150" height="30" rx="15.0" fill="#C50F1F" stroke="#C50F1F" stroke-width="1.5"/>
+<text x="1080" y="467.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="1080" dy="0">→ Delete</tspan></text>
+<text x="600" y="345" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Condition: days since last modified (or last accessed, if access tracking is on)</tspan></text>
+</svg>

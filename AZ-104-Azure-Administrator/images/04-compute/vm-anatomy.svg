@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+<title id="t">Anatomy of an Azure virtual machine: size, image, disks, NIC, NSG and options</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="500" fill="#FFFFFF"/>
+<rect x="30" y="40" width="300" height="320" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="26" width="129.3" height="28" rx="14" fill="#00786B"/>
+<text x="110.65" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="110.65" dy="0">Managed disks</tspan></text>
+<rect x="50" y="75" width="260" height="75" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="180.0" y="105.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="180.0" dy="0">OS disk</tspan></text>
+<text x="180.0" y="129.76000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="180.0" dy="0">C:\  or  /dev/sda</tspan></text>
+<rect x="50" y="165" width="260" height="75" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="180.0" y="195.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="180.0" dy="0">Data disk(s)</tspan></text>
+<text x="180.0" y="219.76000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="180.0" dy="0">F:\ … LUN 0, 1, 2</tspan></text>
+<rect x="50" y="255" width="260" height="85" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="180.0" y="281.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#C50F1F" text-anchor="middle"><tspan x="180.0" dy="0">Temp disk (local)</tspan></text>
+<text x="180.0" y="305.52" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="180.0" dy="0">lost on stop/deallocate,</tspan></text>
+<text x="180.0" y="324.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="180.0" dy="0">resize or host move</tspan></text>
+<rect x="390" y="40" width="420" height="320" rx="14" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<rect x="406" y="26" width="234.60000000000002" height="28" rx="14" fill="#243A5E"/>
+<text x="523.3" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="523.3" dy="0">Virtual machine: vm-web-01</tspan></text>
+<rect x="567.8" y="82.0" width="64.39999999999999" height="44.8" rx="4.199999999999999" fill="#243A5E"/>
+<rect x="573.4" y="87.6" width="53.19999999999999" height="33.599999999999994" rx="2.8" fill="#FFFFFF" opacity="0.25"/>
+<rect x="594.4" y="126.8" width="11.2" height="8.399999999999999" fill="#243A5E"/>
+<rect x="580.4" y="135.2" width="39.199999999999996" height="4.199999999999999" rx="1" fill="#243A5E"/>
+<rect x="410" y="170" width="185" height="80" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="502.5" y="203.52" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="502.5" dy="0">Size</tspan></text>
+<text x="502.5" y="226.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="502.5" dy="0">B2s · 2 vCPU · 4 GiB</tspan></text>
+<rect x="605" y="170" width="185" height="80" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="697.5" y="203.52" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="697.5" dy="0">Image</tspan></text>
+<text x="697.5" y="226.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="697.5" dy="0">Ubuntu 24.04 LTS</tspan></text>
+<rect x="410" y="262" width="185" height="80" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="502.5" y="295.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="502.5" dy="0">Extensions</tspan></text>
+<text x="502.5" y="318.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="502.5" dy="0">scripts · agents</tspan></text>
+<rect x="605" y="262" width="185" height="80" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="697.5" y="295.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="697.5" dy="0">Managed identity</tspan></text>
+<text x="697.5" y="318.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="697.5" dy="0">no secrets in code</tspan></text>
+<rect x="870" y="40" width="300" height="320" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="886" y="26" width="105.0" height="28" rx="14" fill="#0078D4"/>
+<text x="938.5" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="938.5" dy="0">Networking</tspan></text>
+<rect x="890" y="75" width="260" height="70" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="1020.0" y="102.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="1020.0" dy="0">NIC</tspan></text>
+<text x="1020.0" y="127.26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1020.0" dy="0">private IP 10.0.1.4</tspan></text>
+<rect x="890" y="160" width="260" height="70" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="1020.0" y="187.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="1020.0" dy="0">Subnet + NSG</tspan></text>
+<text x="1020.0" y="212.26000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1020.0" dy="0">snet-app · nsg-app</tspan></text>
+<rect x="890" y="245" width="260" height="95" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1020.0" y="276.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="1020.0" dy="0">Public IP (optional)</tspan></text>
+<text x="1020.0" y="300.52" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1020.0" dy="0">Standard SKU · labs only</tspan></text>
+<text x="1020.0" y="319.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1020.0" dy="0">prefer Bastion</tspan></text>
+<path d="M332,200 L386,200" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" marker-start="url(#ah-teal)" stroke-linejoin="round"/>
+<path d="M813,200 L867,200" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" marker-start="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="30" y="395" width="270" height="80" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="165.0" y="427.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="165.0" dy="0">Encryption at host</tspan></text>
+<text x="165.0" y="452.26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="165.0" dy="0">encrypts temp disk + caches</tspan></text>
+<rect x="320" y="395" width="270" height="80" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="455.0" y="427.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="455.0" dy="0">Availability</tspan></text>
+<text x="455.0" y="452.26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="455.0" dy="0">zone · set · scale set</tspan></text>
+<rect x="610" y="395" width="270" height="80" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="745.0" y="427.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="745.0" dy="0">Resize</tspan></text>
+<text x="745.0" y="452.26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="745.0" dy="0">may need restart</tspan></text>
+<rect x="900" y="395" width="270" height="80" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1035.0" y="427.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="1035.0" dy="0">Move</tspan></text>
+<text x="1035.0" y="452.26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1035.0" dy="0">RG · subscription · region</tspan></text>
+</svg>

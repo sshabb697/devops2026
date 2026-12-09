@@ -4,11 +4,13 @@ theme: default
 paginate: true
 size: 16:9
 style: |
-  section { font-size: 28px; }
-  h1 { color: #0078d4; }
+  section { font-size: 26px; padding: 40px 60px 50px; }
+  h1 { color: #0078d4; margin-bottom: 0.3em; }
   h2 { color: #106ebe; }
-  table { font-size: 22px; }
-footer: Azure Cloud Essentials | 05 Networking
+  table { font-size: 21px; }
+  img[alt~="center"] { display: block; margin: 0 auto; }
+  footer { color: #666; font-size: 14px; }
+footer: Azure Administrator (AZ-104) | 05 Networking
 ---
 
 # Module 05
@@ -25,35 +27,48 @@ Make connectivity work — and keep the wrong traffic out
 - “Dev and Prod VNets need to talk privately”
 - “Storage should not be on the public internet”
 - “Website is slow / only one VM — need a load balancer”
+- “The new VM can't reach the internet” (private subnets!)
 
 ---
 
 # VNet & subnets (your private space in Azure)
 
-```
-  VNet 10.0.0.0/16
-  ├── app-subnet     10.0.1.0/24   ← web / App Service VNet integration
-  ├── data-subnet    10.0.2.0/24   ← databases / private endpoints
-  └── AzureBastionSubnet 10.0.3.0/26
-```
+![center w:1100 VNet with app, data, Bastion and gateway subnets](../images/05-networking/vnet-subnets.svg)
 
-Plan address space early — overlapping IPs break peering and hybrid later.
+---
+
+# IP addresses
+
+| Type | Facts |
+|------|-------|
+| **Private IP** | From the subnet range; *Dynamic* (default) or *Static*; stays while the NIC exists |
+| **Public IP** | **Standard SKU** only (Basic retired 30 Sep 2025); always static; zone-redundant or zonal |
+| Secure by default | Standard public IPs are **closed** inbound until an NSG allows traffic |
+| **Public IP prefix** | A contiguous block of public IPs, e.g. for allow-listing |
+
+Attach public IPs to: VM NIC, Load Balancer frontend, NAT gateway, Bastion, VPN gateway, App Gateway, Firewall.
 
 ---
 
 # NSG — your cloud firewall rules
 
-Attach to **subnet** (common) and/or **NIC**.
+![center w:1100 NSG processing order, priorities and default rules](../images/05-networking/nsg-processing.svg)
 
-Examples:
+---
 
-| Priority | Rule |
-|----------|------|
-| 100 | Allow 443 from Internet → app subnet |
-| 110 | Allow 22 from Bastion subnet only |
-| 4096 | Rely on defaults / deny the rest |
+# NSG + ASG in practice
 
-**ASG** = name groups of NICs (“web-servers”) so rules stay readable.
+- Attach NSG to the **subnet** (common) and/or the **NIC**
+- **Application security group** (ASG) = name a set of NICs (`asg-web`, `asg-db`) → rules read like intent:
+  *Allow `asg-web` → `asg-db` on 1433*
+- **Effective security rules** (NIC → Help) show the merged result of subnet + NIC NSGs
+- **IP flow verify** (Network Watcher) answers “would this packet be allowed?”
+
+```bash
+az network nsg rule create -g rg-lab --nsg-name nsg-app -n Allow-HTTPS --priority 100 \
+  --direction Inbound --access Allow --protocol Tcp --destination-port-ranges 443 \
+  --source-address-prefixes Internet
+```
 
 ---
 
@@ -66,72 +81,113 @@ Examples:
 
 ---
 
-# Peering — connect two VNets
+# Azure Bastion
 
-```
-  VNet-Dev  ←── peering ──►  VNet-Shared
-```
+![center w:1100 Browser RDP and SSH through Azure Bastion to VMs without public IPs](../images/05-networking/azure-bastion.svg)
 
-Use when: shared services (DNS, jump box) or app tiers in separate VNets.
+---
 
-Remember:
+# Peering — connect VNets privately
 
-- Address spaces must **not** overlap  
-- Peering is **not** transitive by default (A–B and B–C ≠ A–C)  
+![center w:1100 Hub and spoke peering is not transitive](../images/05-networking/hub-spoke-peering.svg)
+
+---
+
+# Peering settings you'll see
+
+| Setting | Meaning |
+|---------|---------|
+| Allow traffic to remote VNet | Basic connectivity (on by default) |
+| Allow forwarded traffic | Accept traffic not originating in the peer (needed for NVA / firewall routing) |
+| Allow gateway transit | **Hub** shares its VPN/ExpressRoute gateway |
+| Use remote gateways | **Spoke** uses the hub's gateway |
+
+Peering status must be **Connected** on both sides. Address spaces must not overlap.
+
+---
+
+# User-defined routes (UDR)
+
+![center w:1100 Route table sends subnet traffic through Azure Firewall](../images/05-networking/user-defined-routes.svg)
 
 ---
 
 # Reaching PaaS privately
 
-| Approach | Idea |
-|----------|------|
-| Public + firewall IP allow list | Simple; still public endpoint |
-| Service endpoints | Harden path from VNet to Azure service |
-| **Private endpoint** | Private IP inside your VNet for Storage/SQL/Key Vault/… |
+![center w:1100 Public endpoint vs service endpoint vs private endpoint](../images/05-networking/private-endpoint-vs-service-endpoint.svg)
 
-Prod habit: **private endpoint + disable public access** for sensitive data.
+---
+
+# Service endpoint vs private endpoint
+
+| | Service endpoint | Private endpoint |
+|-|------------------|------------------|
+| Where it lives | Setting on a **subnet** | A **NIC with a private IP** in your subnet |
+| PaaS address | Still the public endpoint | Private IP (10.x) |
+| Reach from on-prem / peered VNets | No | **Yes** |
+| DNS | No change | **Private DNS zone** (`privatelink.*`) required |
+| Cost | Free | Hourly + per-GB |
+
+Prod habit: **private endpoint + disable public network access** for sensitive data.
 
 ---
 
 # DNS (enough for daily work)
 
-- Azure-provided DNS works for many labs  
-- **Private DNS zones** pair with private endpoints (name → private IP)  
-- Wrong DNS = “connected but name doesn’t resolve” — very common  
+![center w:1100 Azure DNS public zones versus Private DNS zones](../images/05-networking/azure-dns.svg)
 
 ---
 
-# Spreading traffic
+# DNS troubleshooting
 
-| Service | Layer | Use when |
-|---------|-------|----------|
-| **Load Balancer** | TCP/UDP (L4) | VMs / Scale Sets |
-| **Application Gateway** | HTTP (L7) | Path routing, WAF |
-| Front Door | Global HTTP | Multi-region web entry |
-
-Start with LB for VM farms; App Gateway when you need HTTP features.
+- Wrong DNS = “connected but name doesn’t resolve” — very common
+- From a VM: `nslookup stlabalex.blob.core.windows.net` → should return **10.x** if you use a private endpoint
+- Private DNS zone must be **linked** to the VNet the client uses
+- Custom DNS servers (e.g. AD DCs) must **forward** to `168.63.129.16` to resolve private zones
+- Changed VNet DNS servers? **Restart the VMs** (or renew DHCP) to pick it up
 
 ---
 
-# Hybrid awareness
+# Spreading traffic — pick the right balancer
 
-| Option | Role |
-|--------|------|
-| VPN Gateway | Encrypted tunnel over internet to on-prem |
-| ExpressRoute | Private circuit (enterprise) |
-| Bastion | Admin into Azure VNets |
+![center w:1080 Front Door, Traffic Manager, Application Gateway and Load Balancer by scope and layer](../images/05-networking/load-balancing-options.svg)
 
-You design Azure networking so it fits the company’s existing network.
+---
+
+# Azure Load Balancer — how it works
+
+![center w:1100 Frontend, rules, probe and backend pool, with a troubleshooting checklist](../images/05-networking/load-balancer-anatomy.svg)
+
+---
+
+# Public vs internal load balancer
+
+| | Public LB | Internal LB |
+|-|-----------|-------------|
+| Frontend | Public IP (Standard) | Private IP in a subnet |
+| Typical use | Internet → web tier | Web tier → app/DB tier; on-prem → Azure |
+| Outbound internet | Outbound rules possible | None — add a NAT gateway |
+
+- **Session persistence:** None (5-tuple, default) · Client IP · Client IP + protocol
+- **HA ports** (internal only): one rule for all ports — used for NVAs
+- Basic Load Balancer was **retired 30 Sep 2025** → Standard only
+
+---
+
+# Hybrid and outbound connectivity
+
+![center w:1100 VPN vs ExpressRoute, and NAT gateway for outbound internet](../images/05-networking/hybrid-and-outbound.svg)
 
 ---
 
 # Demo (25 min)
 
-1. Create VNet with `app` + `data` subnets  
-2. Put a VM in `app`; NSG allow SSH/RDP only from you / Bastion  
-3. Create second VNet → peer  
-4. Show private IPs; discuss what NSG must allow for cross-talk  
-5. Diagram private endpoint to storage (create if time)  
+1. Create VNet with `snet-app` + `snet-data` + `AzureBastionSubnet`
+2. VM in `snet-app` (no public IP); NSG + ASG; connect via **Bastion**
+3. Second VNet → **peer** → ping across private IPs
+4. Storage account → **private endpoint** + private DNS zone → `nslookup` from the VM
+5. Two VMs behind an internal **Standard Load Balancer**; stop nginx on one → watch the probe
+6. Network Watcher → **IP flow verify** and **Next hop**
 
 ---
 
@@ -139,26 +195,39 @@ You design Azure networking so it fits the company’s existing network.
 
 > “VM cannot reach Azure SQL / storage”
 
-1. NSG effective rules?  
-2. Correct subnet / route?  
-3. Public firewall on the PaaS service?  
-4. Private endpoint + DNS correct?  
-5. App using the right hostname?  
+1. NSG effective rules (outbound on the VM side)?
+2. Correct subnet / **route** (UDR to a firewall that blocks it?)
+3. Public firewall on the PaaS service?
+4. Private endpoint + **DNS** correct (does the name resolve to 10.x)?
+5. App using the right hostname and credentials?
+
+---
+
+# Exam focus (AZ-104)
+
+**Virtual networks**
+- ☐ VNets & subnets · peering · public IPs · user-defined routes · troubleshoot connectivity
+
+**Secure access**
+- ☐ NSGs & ASGs · evaluate effective security rules · Azure Bastion · service endpoints · private endpoints
+
+**Name resolution & load balancing**
+- ☐ Azure DNS · internal or public load balancer · troubleshoot load balancing
 
 ---
 
 # Summary
 
-- Design VNets/subnets on purpose  
-- NSG = allow what you need, nothing else  
-- Peer for private connectivity between VNets  
-- Prefer private endpoints for sensitive PaaS  
-- Know L4 vs L7 load balancing  
+- Design VNets/subnets on purpose; ranges never overlap
+- NSG = allow what you need, nothing else; check **effective rules**
+- Peering is not transitive; UDRs steer traffic through firewalls
+- Private endpoints + private DNS for sensitive PaaS
+- Standard LB: frontend → rule → probe → pool; probe health first when troubleshooting
 
 ---
 
 # Next
 
-➡️ **Module 06 — Monitor & Protect**
+➡️ **Module 06 — Monitor & Protect** · lab: **[Lab 05](../Labs/05-Networking-VNet-NSG-Peering.md)** · AZ-104 deep dive: [Lab 13](../Labs/13-Networking-Bastion-UDR-Private-Endpoint.md)
 
 See problems early · recover when things go wrong

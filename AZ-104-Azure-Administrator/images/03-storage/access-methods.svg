@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+<title id="t">Ways to authorize storage access ranked from most to least preferred, plus the network layer</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="500" fill="#FFFFFF"/>
+<rect x="90" y="30" width="640" height="76" rx="10" fill="#EAF5EA" stroke="#107C10" stroke-width="2"/>
+<circle cx="122" cy="68" r="16" fill="#107C10"/>
+<text x="122" y="74.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="122" dy="0">1</tspan></text>
+<text x="150" y="62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#107C10" text-anchor="start"><tspan x="150" dy="0">Microsoft Entra ID + RBAC data roles</tspan></text>
+<text x="150" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="150" dy="0">Storage Blob Data Reader / Contributor · no secrets · auditable</tspan></text>
+<rect x="90" y="118" width="640" height="76" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<circle cx="122" cy="156" r="16" fill="#00786B"/>
+<text x="122" y="162.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="122" dy="0">2</tspan></text>
+<text x="150" y="150" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#00786B" text-anchor="start"><tspan x="150" dy="0">User delegation SAS</tspan></text>
+<text x="150" y="176" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="150" dy="0">SAS signed with Entra credentials · Blob · short expiry</tspan></text>
+<rect x="90" y="206" width="640" height="76" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<circle cx="122" cy="244" r="16" fill="#0078D4"/>
+<text x="122" y="250.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="122" dy="0">3</tspan></text>
+<text x="150" y="238" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0078D4" text-anchor="start"><tspan x="150" dy="0">Service SAS + stored access policy</tspan></text>
+<text x="150" y="264" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="150" dy="0">One service · revoke by changing or deleting the policy</tspan></text>
+<rect x="90" y="294" width="640" height="76" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<circle cx="122" cy="332" r="16" fill="#8A6100"/>
+<text x="122" y="338.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="122" dy="0">4</tspan></text>
+<text x="150" y="326" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#8A6100" text-anchor="start"><tspan x="150" dy="0">Account SAS / ad-hoc service SAS</tspan></text>
+<text x="150" y="352" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="150" dy="0">Can&#x27;t be revoked early, except by rotating the key</tspan></text>
+<rect x="90" y="382" width="640" height="76" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<circle cx="122" cy="420" r="16" fill="#C50F1F"/>
+<text x="122" y="426.12" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="122" dy="0">5</tspan></text>
+<text x="150" y="414" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#C50F1F" text-anchor="start"><tspan x="150" dy="0">Account access key</tspan></text>
+<text x="150" y="440" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="150" dy="0">Full control of everything · rotate key1/key2 · keep in Key Vault</tspan></text>
+<path d="M50,460 L50,34" fill="none" stroke="#107C10" stroke-width="4" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<text x="38" y="250" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#107C10" text-anchor="middle" transform="rotate(-90 38 250)"><tspan x="38" dy="0">PREFER</tspan></text>
+<rect x="770" y="30" width="400" height="440" rx="14" fill="#FFFFFF" stroke="#243A5E" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="786" y="16" width="283.20000000000005" height="28" rx="14" fill="#243A5E"/>
+<text x="927.6" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="927.6" dy="0">+ Network layer (separate check)</tspan></text>
+<rect x="795" y="65" width="350" height="80" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="970.0" y="98.16000000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#C50F1F" text-anchor="middle"><tspan x="970.0" dy="0">All networks</tspan></text>
+<text x="970.0" y="122.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">public endpoint open to internet</tspan></text>
+<rect x="795" y="160" width="350" height="80" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="970.0" y="193.16" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="970.0" dy="0">Selected networks</tspan></text>
+<text x="970.0" y="217.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">firewall: VNet rules + IP rules</tspan></text>
+<rect x="795" y="255" width="350" height="80" rx="10" fill="#EAF5EA" stroke="#107C10" stroke-width="2"/>
+<text x="970.0" y="288.15999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#107C10" text-anchor="middle"><tspan x="970.0" dy="0">Private endpoint only</tspan></text>
+<text x="970.0" y="312.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">public network access disabled</tspan></text>
+<text x="970" y="380" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="970" dy="0">Identity decides WHO.</tspan><tspan x="970" dy="1.28em">Network decides FROM WHERE.</tspan><tspan x="970" dy="1.28em">A request must pass both.</tspan></text>
+</svg>

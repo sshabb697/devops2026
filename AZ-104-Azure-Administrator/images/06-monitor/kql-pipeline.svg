@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+<title id="t">KQL query pipeline: table, where, summarize, where, result</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="500" fill="#FFFFFF"/>
+<rect x="30" y="30" width="650" height="190" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="55" y="70" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve"><tspan x="55" dy="0">Heartbeat</tspan><tspan x="55" dy="1.55em">| where TimeGenerated &gt; ago(1h)</tspan><tspan x="55" dy="1.55em">| summarize LastSeen = max(TimeGenerated) by Computer</tspan><tspan x="55" dy="1.55em">| where LastSeen &lt; ago(15m)</tspan><tspan x="55" dy="1.55em">| order by LastSeen asc</tspan></text>
+<rect x="710" y="30" width="460" height="190" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="940.0" y="97.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="940.0" dy="0">Operators you&#x27;ll use daily</tspan></text>
+<text x="940.0" y="123.35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="940.0" dy="0">where · project · extend · order by · top</tspan></text>
+<text x="940.0" y="143.15" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="940.0" dy="0">summarize count() by bin(TimeGenerated, 5m)</tspan></text>
+<text x="940.0" y="162.95000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="940.0" dy="0">join · distinct · render timechart</tspan></text>
+<rect x="30" y="260" width="240" height="210" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="150" y="290" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#00786B" text-anchor="middle" xml:space="preserve"><tspan x="150" dy="0">Heartbeat</tspan></text>
+<text x="150" y="313" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="150" dy="0">every VM, every minute</tspan></text>
+<rect x="55" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="105" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="155" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="205" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="55" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="105" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="155" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="205" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="55" y="394" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="105" y="394" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="155" y="394" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="205" y="394" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<path d="M273,365 L317,365" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<rect x="320" y="260" width="240" height="210" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="440" y="290" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#00786B" text-anchor="middle" xml:space="preserve"><tspan x="440" dy="0">where</tspan></text>
+<text x="440" y="313" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="440" dy="0">last hour only</tspan></text>
+<rect x="345" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="395" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="445" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="495" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="345" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="395" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="445" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="495" y="362" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<path d="M563,365 L607,365" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<rect x="610" y="260" width="240" height="210" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="730" y="290" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#00786B" text-anchor="middle" xml:space="preserve"><tspan x="730" dy="0">summarize</tspan></text>
+<text x="730" y="313" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="730" dy="0">1 row per computer</tspan></text>
+<rect x="635" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="685" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="735" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="785" y="330" width="42" height="22" rx="4" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<path d="M853,365 L897,365" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<rect x="900" y="260" width="240" height="210" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="1020" y="290" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#00786B" text-anchor="middle" xml:space="preserve"><tspan x="1020" dy="0">where</tspan></text>
+<text x="1020" y="313" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1020" dy="0">silent &gt; 15 min</tspan></text>
+<rect x="925" y="330" width="42" height="22" rx="4" fill="#00786B" stroke="#00786B" stroke-width="2"/>
+<text x="1035" y="450" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="1035" dy="0">= VMs that stopped reporting</tspan></text>
+</svg>

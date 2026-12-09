@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="t">
+<title id="t">Azure resource hierarchy: tenant, management groups, subscriptions, resource groups and resources</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="540" fill="#FFFFFF"/>
+<text x="30" y="61" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="start"><tspan x="30" dy="0">Tenant</tspan></text>
+<text x="975" y="61" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="975" dy="0">Identities live here (Entra ID)</tspan></text>
+<text x="30" y="146" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="start"><tspan x="30" dy="0">Root MG</tspan></text>
+<text x="975" y="146" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="975" dy="0">Org-wide policy &amp; RBAC</tspan></text>
+<text x="30" y="231" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="start"><tspan x="30" dy="0">Mgmt groups</tspan></text>
+<text x="975" y="231" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="975" dy="0">Group subs by purpose</tspan></text>
+<text x="30" y="316" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="start"><tspan x="30" dy="0">Subscriptions</tspan></text>
+<text x="975" y="316" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="975" dy="0">Billing + quota boundary</tspan></text>
+<text x="30" y="401" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="start"><tspan x="30" dy="0">Resource groups</tspan></text>
+<text x="975" y="401" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="975" dy="0">Same lifecycle · RBAC scope</tspan></text>
+<text x="30" y="486" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="start"><tspan x="30" dy="0">Resources</tspan></text>
+<text x="975" y="486" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="975" dy="0">Tags · locks · diagnostics</tspan></text>
+<path d="M212,118 L212,500" fill="none" stroke="#5C2E91" stroke-width="3" marker-end="url(#ah-purple)" stroke-linejoin="round"/>
+<text x="200" y="310" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#5C2E91" text-anchor="middle" transform="rotate(-90 200 310)"><tspan x="200" dy="0">RBAC &amp; Policy inherit downward</tspan></text>
+<rect x="235" y="30" width="700" height="50" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="585.0" y="60.099999999999994" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="585.0" dy="0">Microsoft Entra tenant  ·  contoso.onmicrosoft.com</tspan></text>
+<path d="M585,80 L585,97.5 L585,97.5 L585,115" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="470.0" y="115" width="230" height="50" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="585.0" y="144.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="585.0" dy="0">Tenant Root Group</tspan></text>
+<path d="M585,165 L585,182.5 L390,182.5 L390,200" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<path d="M585,165 L585,182.5 L760,182.5 L760,200" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="290.0" y="200" width="200" height="50" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="390.0" y="229.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="390.0" dy="0">mg-platform</tspan></text>
+<rect x="660.0" y="200" width="200" height="50" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="760.0" y="229.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="760.0" dy="0">mg-workloads</tspan></text>
+<path d="M390,250 L390,267.5 L390,267.5 L390,285" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<path d="M760,250 L760,267.5 L660,267.5 L660,285" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<path d="M760,250 L760,267.5 L855,267.5 L855,285" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="290.0" y="285" width="200" height="50" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="390.0" y="314.79999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="390.0" dy="0">sub-connectivity</tspan></text>
+<rect x="577.5" y="285" width="165" height="50" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="660.0" y="314.79999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="660.0" dy="0">sub-prod</tspan></text>
+<rect x="772.5" y="285" width="165" height="50" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="855.0" y="314.79999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="855.0" dy="0">sub-dev</tspan></text>
+<path d="M390,335 L390,352.5 L390,352.5 L390,370" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="290.0" y="370" width="200" height="50" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="390.0" y="399.79999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="390.0" dy="0">rg-hub-network</tspan></text>
+<path d="M660,335 L660,352.5 L660,352.5 L660,370" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="577.5" y="370" width="165" height="50" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="660.0" y="399.79999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="660.0" dy="0">rg-web-prod</tspan></text>
+<path d="M855,335 L855,352.5 L855,352.5 L855,370" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="772.5" y="370" width="165" height="50" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="855.0" y="399.79999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="855.0" dy="0">rg-web-dev</tspan></text>
+<path d="M390,420 L390,437.5 L390,437.5 L390,455" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="290.0" y="455" width="200" height="50" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="390.0" y="484.20000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="390.0" dy="0">VNet · Firewall</tspan></text>
+<path d="M660,420 L660,437.5 L660,437.5 L660,455" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="572.5" y="455" width="175" height="50" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="660.0" y="484.20000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="660.0" dy="0">App Service · SQL</tspan></text>
+<path d="M855,420 L855,437.5 L855,437.5 L855,455" fill="none" stroke="#8A8886" stroke-width="2" stroke-linejoin="round"/>
+<rect x="767.5" y="455" width="175" height="50" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="855.0" y="484.20000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="855.0" dy="0">VM · VNet · Storage</tspan></text>
+</svg>

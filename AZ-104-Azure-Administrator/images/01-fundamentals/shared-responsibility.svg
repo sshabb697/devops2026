@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t">
+<title id="t">Shared responsibility: who manages each layer in on-premises, IaaS, PaaS and SaaS</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<rect x="290" y="20" width="210" height="56" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="395.0" y="56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">On-premises</tspan></text>
+<rect x="515" y="20" width="210" height="56" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="620.0" y="56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="620.0" dy="0">IaaS</tspan></text>
+<rect x="740" y="20" width="210" height="56" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="845.0" y="56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="845.0" dy="0">PaaS</tspan></text>
+<rect x="965" y="20" width="210" height="56" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="1070.0" y="56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1070.0" dy="0">SaaS</tspan></text>
+<text x="272" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#201F1E" text-anchor="end"><tspan x="272" dy="0">Data &amp; access</tspan></text>
+<rect x="290" y="92" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="395.0" y="129" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">You</tspan></text>
+<rect x="515" y="92" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="620.0" y="129" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="620.0" dy="0">You</tspan></text>
+<rect x="740" y="92" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="845.0" y="129" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="845.0" dy="0">You</tspan></text>
+<rect x="965" y="92" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="1070.0" y="129" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1070.0" dy="0">You</tspan></text>
+<text x="272" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#201F1E" text-anchor="end"><tspan x="272" dy="0">Applications</tspan></text>
+<rect x="290" y="162" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="395.0" y="199" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">You</tspan></text>
+<rect x="515" y="162" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="620.0" y="199" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="620.0" dy="0">You</tspan></text>
+<rect x="740" y="162" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="845.0" y="199" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="845.0" dy="0">You</tspan></text>
+<rect x="965" y="162" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1070.0" y="199" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="1070.0" dy="0">Microsoft</tspan></text>
+<text x="272" y="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#201F1E" text-anchor="end"><tspan x="272" dy="0">Runtime &amp; middleware</tspan></text>
+<rect x="290" y="232" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="395.0" y="269" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">You</tspan></text>
+<rect x="515" y="232" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="620.0" y="269" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="620.0" dy="0">You</tspan></text>
+<rect x="740" y="232" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="845.0" y="269" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="845.0" dy="0">Microsoft</tspan></text>
+<rect x="965" y="232" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1070.0" y="269" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="1070.0" dy="0">Microsoft</tspan></text>
+<text x="272" y="340" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#201F1E" text-anchor="end"><tspan x="272" dy="0">Operating system</tspan></text>
+<rect x="290" y="302" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="395.0" y="339" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">You</tspan></text>
+<rect x="515" y="302" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="620.0" y="339" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="620.0" dy="0">You</tspan></text>
+<rect x="740" y="302" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="845.0" y="339" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="845.0" dy="0">Microsoft</tspan></text>
+<rect x="965" y="302" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1070.0" y="339" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="1070.0" dy="0">Microsoft</tspan></text>
+<text x="272" y="410" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#201F1E" text-anchor="end"><tspan x="272" dy="0">Virtualization / hosts</tspan></text>
+<rect x="290" y="372" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="395.0" y="409" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">You</tspan></text>
+<rect x="515" y="372" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="620.0" y="409" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="620.0" dy="0">Microsoft</tspan></text>
+<rect x="740" y="372" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="845.0" y="409" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="845.0" dy="0">Microsoft</tspan></text>
+<rect x="965" y="372" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1070.0" y="409" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="1070.0" dy="0">Microsoft</tspan></text>
+<text x="272" y="480" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#201F1E" text-anchor="end"><tspan x="272" dy="0">Network &amp; physical DC</tspan></text>
+<rect x="290" y="442" width="210" height="60" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="395.0" y="479" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="395.0" dy="0">You</tspan></text>
+<rect x="515" y="442" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="620.0" y="479" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="620.0" dy="0">Microsoft</tspan></text>
+<rect x="740" y="442" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="845.0" y="479" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="845.0" dy="0">Microsoft</tspan></text>
+<rect x="965" y="442" width="210" height="60" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1070.0" y="479" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="1070.0" dy="0">Microsoft</tspan></text>
+<text x="395.0" y="532" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#605E5C" text-anchor="middle" font-style="italic"><tspan x="395.0" dy="0">Your own datacenter</tspan></text>
+<text x="620.0" y="532" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#605E5C" text-anchor="middle" font-style="italic"><tspan x="620.0" dy="0">Azure Virtual Machines</tspan></text>
+<text x="845.0" y="532" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#605E5C" text-anchor="middle" font-style="italic"><tspan x="845.0" dy="0">App Service, Azure SQL</tspan></text>
+<text x="1070.0" y="532" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#605E5C" text-anchor="middle" font-style="italic"><tspan x="1070.0" dy="0">Microsoft 365</tspan></text>
+<rect x="290" y="556" width="22" height="22" rx="4" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="322" y="573" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="322" dy="0">You manage</tspan></text>
+<rect x="460" y="556" width="22" height="22" rx="4" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="492" y="573" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="492" dy="0">Microsoft manages</tspan></text>
+<text x="1150" y="573" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0078D4" text-anchor="end"><tspan x="1150" dy="0">Your data, identities and access are always your job.</tspan></text>
+</svg>

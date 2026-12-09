@@ -122,6 +122,7 @@ You have practiced the **daily Azure loop**:
 
 Continue with:
 
+- **AZ-104 deep-dive labs:** [Lab 08 — Identity, governance & cost](./08-Identity-Governance-and-Cost.md) → … → [Lab 15 — Backup & Site Recovery](./15-Backup-Restore-and-Site-Recovery.md)  
 - [Daily Playbook slides](../Slides/07-Daily-Playbook.md)  
 - [Azure DevOps 6-Day Course](../../Azure-DevOps-6-Day-Course/)  
 - [.NET Deployment Workshop](../../Azure-DevOps-6-Day-Course/DotNet-Deployment-Workshop/) (deploy App Service from a pipeline)

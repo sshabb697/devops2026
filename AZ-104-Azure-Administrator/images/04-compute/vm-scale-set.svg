@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t">
+<title id="t">VM Scale Set behind a load balancer with an autoscale profile</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<circle cx="70" cy="200" r="32" fill="#FFFFFF" stroke="#0078D4" stroke-width="2.5"/>
+<ellipse cx="70" cy="200" rx="14.4" ry="32" fill="none" stroke="#0078D4" stroke-width="2"/>
+<line x1="38" y1="200" x2="102" y2="200" stroke="#0078D4" stroke-width="2"/>
+<path d="M42.16,184.0 H97.84 M42.16,216.0 H97.84" stroke="#0078D4" stroke-width="1.5"/>
+<text x="70" y="255" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="70" dy="0">users</tspan></text>
+<path d="M105,200 L155,200" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="160" y="150" width="170" height="100" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="245.0" y="192.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="245.0" dy="0">Load balancer</tspan></text>
+<text x="245.0" y="217.26000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="245.0" dy="0">or App Gateway</tspan></text>
+<path d="M333,200 L393,200" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="400" y="40" width="440" height="330" rx="14" fill="#FFFFFF" stroke="#243A5E" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="416" y="26" width="299.40000000000003" height="28" rx="14" fill="#243A5E"/>
+<text x="565.7" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="565.7" dy="0">vmss-web  (Flexible · zones 1·2·3)</tspan></text>
+<rect x="425" y="80" width="110" height="95" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<rect x="461.6" y="104.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#243A5E"/>
+<rect x="464.8" y="107.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="476.8" y="129.6" width="6.4" height="4.800000000000001" fill="#243A5E"/>
+<rect x="468.8" y="134.4" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#243A5E"/>
+<text x="480" y="162" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="480" dy="0">instance 0</tspan></text>
+<rect x="565" y="80" width="110" height="95" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<rect x="601.6" y="104.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#243A5E"/>
+<rect x="604.8000000000001" y="107.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="616.8" y="129.6" width="6.4" height="4.800000000000001" fill="#243A5E"/>
+<rect x="608.8" y="134.4" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#243A5E"/>
+<text x="620" y="162" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="620" dy="0">instance 1</tspan></text>
+<rect x="705" y="80" width="110" height="95" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<rect x="741.6" y="104.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#243A5E"/>
+<rect x="744.8000000000001" y="107.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="756.8" y="129.6" width="6.4" height="4.800000000000001" fill="#243A5E"/>
+<rect x="748.8" y="134.4" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#243A5E"/>
+<text x="760" y="162" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="760" dy="0">instance 2</tspan></text>
+<rect x="425" y="210" width="110" height="95" rx="10" fill="#FFFFFF" stroke="#243A5E" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="461.6" y="234.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#605E5C"/>
+<rect x="464.8" y="237.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="476.8" y="259.6" width="6.4" height="4.800000000000001" fill="#605E5C"/>
+<rect x="468.8" y="264.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#605E5C"/>
+<text x="480" y="292" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="480" dy="0">added</tspan></text>
+<rect x="565" y="210" width="110" height="95" rx="10" fill="#FFFFFF" stroke="#243A5E" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="601.6" y="234.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#605E5C"/>
+<rect x="604.8000000000001" y="237.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="616.8" y="259.6" width="6.4" height="4.800000000000001" fill="#605E5C"/>
+<rect x="608.8" y="264.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#605E5C"/>
+<text x="620" y="292" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="620" dy="0">added</tspan></text>
+<rect x="705" y="210" width="110" height="95" rx="10" fill="#FFFFFF" stroke="#243A5E" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="741.6" y="234.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#605E5C"/>
+<rect x="744.8000000000001" y="237.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="756.8" y="259.6" width="6.4" height="4.800000000000001" fill="#605E5C"/>
+<rect x="748.8" y="264.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#605E5C"/>
+<text x="760" y="292" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="760" dy="0">added</tspan></text>
+<text x="620" y="352" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#243A5E" text-anchor="middle"><tspan x="620" dy="0">Identical VMs from one model · spread across zones</tspan></text>
+<rect x="890" y="40" width="280" height="330" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="1030.0" y="115.29999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="1030.0" dy="0">Autoscale profile</tspan></text>
+<text x="1030.0" y="140.29999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">Min 2 · Max 10 · Default 2</tspan></text>
+<text x="1030.0" y="158.78" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0"> </tspan></text>
+<text x="1030.0" y="177.26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">Scale OUT: CPU &gt; 70%</tspan></text>
+<text x="1030.0" y="195.73999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">for 10 min → +1 instance</tspan></text>
+<text x="1030.0" y="214.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0"> </tspan></text>
+<text x="1030.0" y="232.69999999999996" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">Scale IN: CPU &lt; 30%</tspan></text>
+<text x="1030.0" y="251.17999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">for 10 min → −1 instance</tspan></text>
+<text x="1030.0" y="269.65999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0"> </tspan></text>
+<text x="1030.0" y="288.14" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">Cool-down 5 min</tspan></text>
+<text x="1030.0" y="306.62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1030.0" dy="0">or schedule-based</tspan></text>
+<path d="M887,205 L843,205" fill="none" stroke="#8A6100" stroke-width="3" marker-end="url(#ah-gold)" stroke-linejoin="round"/>
+<text x="600" y="420" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Orchestration mode is fixed at creation:  Flexible (recommended, up to 1,000 VMs, mixed sizes)  ·  Uniform (identical instances)</tspan></text>
+</svg>

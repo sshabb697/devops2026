@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="t">
+<title id="t">Course map: seven modules mapped to the five AZ-104 exam domains</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="480" fill="#FFFFFF"/>
+<path d="M100.0,90 L1100.02,90" fill="none" stroke="#C8C6C4" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="100.0" cy="90" r="36" fill="#0078D4" stroke="#FFFFFF" stroke-width="4"/>
+<text x="100.0" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="100.0" dy="0">01</tspan></text>
+<text x="100.0" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="100.0" dy="0">Fundamentals</tspan></text>
+<text x="100.0" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="100.0" dy="0">&amp; governance</tspan></text>
+<path d="M100.0,196 L100.0,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<circle cx="266.66999999999996" cy="90" r="36" fill="#0078D4" stroke="#FFFFFF" stroke-width="4"/>
+<text x="266.66999999999996" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="266.66999999999996" dy="0">02</tspan></text>
+<text x="266.66999999999996" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="266.66999999999996" dy="0">Identity</tspan></text>
+<text x="266.66999999999996" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="266.66999999999996" dy="0">&amp; access</tspan></text>
+<path d="M266.66999999999996,196 L266.66999999999996,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<circle cx="433.34" cy="90" r="36" fill="#0078D4" stroke="#FFFFFF" stroke-width="4"/>
+<text x="433.34" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="433.34" dy="0">03</tspan></text>
+<text x="433.34" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="433.34" dy="0">Storage</tspan></text>
+<path d="M433.34,196 L433.34,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<circle cx="600.01" cy="90" r="36" fill="#0078D4" stroke="#FFFFFF" stroke-width="4"/>
+<text x="600.01" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="600.01" dy="0">04</tspan></text>
+<text x="600.01" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="600.01" dy="0">Compute</tspan></text>
+<path d="M600.01,196 L600.01,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<circle cx="766.68" cy="90" r="36" fill="#0078D4" stroke="#FFFFFF" stroke-width="4"/>
+<text x="766.68" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="766.68" dy="0">05</tspan></text>
+<text x="766.68" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="766.68" dy="0">Networking</tspan></text>
+<path d="M766.68,196 L766.68,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<circle cx="933.3499999999999" cy="90" r="36" fill="#0078D4" stroke="#FFFFFF" stroke-width="4"/>
+<text x="933.3499999999999" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="933.3499999999999" dy="0">06</tspan></text>
+<text x="933.3499999999999" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="933.3499999999999" dy="0">Monitor</tspan></text>
+<text x="933.3499999999999" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="933.3499999999999" dy="0">&amp; backup</tspan></text>
+<path d="M933.3499999999999,196 L933.3499999999999,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<circle cx="1100.02" cy="90" r="36" fill="#243A5E" stroke="#FFFFFF" stroke-width="4"/>
+<text x="1100.02" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1100.02" dy="0">07</tspan></text>
+<text x="1100.02" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#201F1E" text-anchor="middle"><tspan x="1100.02" dy="0">Playbook</tspan></text>
+<text x="1100.02" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="1100.02" dy="0">+ capstone</tspan></text>
+<path d="M1100.02,196 L1100.02,228" fill="none" stroke="#A19F9D" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<text x="30" y="250" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#605E5C" text-anchor="start"><tspan x="30" dy="0">AZ-104 exam domains (skills measured as of April 2026)</tspan></text>
+<rect x="30" y="264" width="307" height="84" rx="10" fill="#5C2E91" stroke="#5C2E91" stroke-width="2"/>
+<text x="183.5" y="298" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="183.5" dy="0">Identities &amp; governance</tspan></text>
+<text x="183.5" y="328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="183.5" dy="0">20–25%</tspan></text>
+<rect x="350" y="264" width="167" height="84" rx="10" fill="#00786B" stroke="#00786B" stroke-width="2"/>
+<text x="433.5" y="298" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="433.5" dy="0">Storage</tspan></text>
+<text x="433.5" y="328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="433.5" dy="0">15–20%</tspan></text>
+<rect x="530" y="264" width="153" height="84" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="606.5" y="298" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="606.5" dy="0">Compute</tspan></text>
+<text x="606.5" y="328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="606.5" dy="0">20–25%</tspan></text>
+<rect x="696" y="264" width="154" height="84" rx="10" fill="#107C10" stroke="#107C10" stroke-width="2"/>
+<text x="773.0" y="298" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="773.0" dy="0">Networking</tspan></text>
+<text x="773.0" y="328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="773.0" dy="0">15–20%</tspan></text>
+<rect x="863" y="264" width="154" height="84" rx="10" fill="#C04E0C" stroke="#C04E0C" stroke-width="2"/>
+<text x="940.0" y="298" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="940.0" dy="0">Monitor</tspan></text>
+<text x="940.0" y="328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="940.0" dy="0">10–15%</tspan></text>
+<rect x="1030" y="264" width="140" height="84" rx="10" fill="#605E5C" stroke="#605E5C" stroke-width="2"/>
+<text x="1100.0" y="298" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1100.0" dy="0">All domains</tspan></text>
+<text x="1100.0" y="328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1100.0" dy="0">hands-on</tspan></text>
+<text x="600" y="395" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Every module follows the same rhythm</tspan></text>
+<rect x="115.0" y="419.0" width="170" height="32" rx="16.0" fill="#243A5E" stroke="#243A5E" stroke-width="1.5"/>
+<text x="200" y="440.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="200" dy="0">1  Why it matters</tspan></text>
+<path d="M288,435 L310,435" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="315.0" y="419.0" width="170" height="32" rx="16.0" fill="#243A5E" stroke="#243A5E" stroke-width="1.5"/>
+<text x="400" y="440.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="400" dy="0">2  How it works</tspan></text>
+<path d="M488,435 L510,435" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="515.0" y="419.0" width="170" height="32" rx="16.0" fill="#243A5E" stroke="#243A5E" stroke-width="1.5"/>
+<text x="600" y="440.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">3  Demo</tspan></text>
+<path d="M688,435 L710,435" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="715.0" y="419.0" width="170" height="32" rx="16.0" fill="#243A5E" stroke="#243A5E" stroke-width="1.5"/>
+<text x="800" y="440.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="800" dy="0">4  Lab</tspan></text>
+<path d="M888,435 L910,435" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="915.0" y="419.0" width="170" height="32" rx="16.0" fill="#243A5E" stroke="#243A5E" stroke-width="1.5"/>
+<text x="1000" y="440.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="1000" dy="0">5  Scenario</tspan></text>
+</svg>

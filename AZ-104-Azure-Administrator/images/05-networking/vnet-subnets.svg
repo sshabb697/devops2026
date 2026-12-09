@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t">
+<title id="t">Virtual network with app, data, Bastion and gateway subnets</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="520" fill="#FFFFFF"/>
+<rect x="30" y="30" width="820" height="460" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="364.20000000000005" height="28" rx="14" fill="#0078D4"/>
+<text x="228.10000000000002" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="228.10000000000002" dy="0">VNet  vnet-app  ·  10.0.0.0/16  ·  East US</tspan></text>
+<rect x="60" y="80" width="370" height="180" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="76" y="66" width="205.44" height="28" rx="14" fill="#00786B"/>
+<text x="178.72" y="85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="178.72" dy="0">snet-app  ·  10.0.1.0/24</tspan></text>
+<rect x="450" y="80" width="370" height="180" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="466" y="66" width="213.0" height="28" rx="14" fill="#00786B"/>
+<text x="572.5" y="85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="572.5" dy="0">snet-data  ·  10.0.2.0/24</tspan></text>
+<rect x="60" y="295" width="370" height="180" rx="14" fill="#FFFFFF" stroke="#5C2E91" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="76" y="281" width="281.04" height="28" rx="14" fill="#5C2E91"/>
+<text x="216.52" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="216.52" dy="0">AzureBastionSubnet  ·  10.0.3.0/26</tspan></text>
+<rect x="450" y="295" width="370" height="180" rx="14" fill="#FFFFFF" stroke="#8A6100" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="466" y="281" width="258.36" height="28" rx="14" fill="#8A6100"/>
+<text x="595.1800000000001" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="595.1800000000001" dy="0">GatewaySubnet  ·  10.0.255.0/27</tspan></text>
+<rect x="137.0" y="135.0" width="46.0" height="32.0" rx="3.0" fill="#0078D4"/>
+<rect x="141.0" y="139.0" width="38.0" height="24.0" rx="2.0" fill="#FFFFFF" opacity="0.25"/>
+<rect x="156.0" y="167.0" width="8.0" height="6.0" fill="#0078D4"/>
+<rect x="146.0" y="173.0" width="28.0" height="3.0" rx="1" fill="#0078D4"/>
+<text x="160" y="205" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="160" dy="0">vm-web-01</tspan><tspan x="160" dy="1.28em">10.0.1.4</tspan></text>
+<rect x="289.54" y="116.0" width="80.92" height="28" rx="14.0" fill="#C50F1F" stroke="#C50F1F" stroke-width="1.5"/>
+<text x="330" y="135.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="330" dy="0">nsg-app</tspan></text>
+<text x="330" y="165" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="330" dy="0">NSG on subnet</tspan></text>
+<path d="M545.0,141.0 L545.0,179.0 A15.0,5.0 0 0 0 575.0,179.0 L575.0,141.0" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<ellipse cx="560" cy="141.0" rx="15.0" ry="5.0" fill="#00786B"/>
+<text x="560" y="205" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="560" dy="0">private endpoint</tspan><tspan x="560" dy="1.28em">→ storage · 10.0.2.4</tspan></text>
+<path d="M711.2,157.8 v-7.700000000000001 a8.8,8.8 0 0 1 17.6,0 v7.700000000000001" fill="none" stroke="#00786B" stroke-width="3.3000000000000003"/>
+<rect x="705.7" y="157.8" width="28.6" height="22.0" rx="3.3000000000000003" fill="#00786B"/>
+<rect x="90" y="340" width="310" height="110" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="245.0" y="378.62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="245.0" dy="0">Azure Bastion</tspan></text>
+<text x="245.0" y="403.02" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="245.0" dy="0">browser RDP / SSH</tspan></text>
+<text x="245.0" y="421.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="245.0" dy="0">size /26 or larger</tspan></text>
+<rect x="480" y="340" width="310" height="110" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="635.0" y="378.62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="635.0" dy="0">VPN / ExpressRoute gateway</tspan></text>
+<text x="635.0" y="403.02" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="635.0" dy="0">hybrid connectivity</tspan></text>
+<text x="635.0" y="421.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="635.0" dy="0">size /27 or larger</tspan></text>
+<rect x="880" y="30" width="290" height="460" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="1025.0" y="63.1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="1025.0" dy="0">Rules of thumb</tspan></text>
+<text x="1025.0" y="88.1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">Azure reserves 5 IPs per subnet:</tspan></text>
+<text x="1025.0" y="106.58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">first 4 + last (broadcast)</tspan></text>
+<text x="1025.0" y="125.06" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">/24 → 251 usable</tspan></text>
+<text x="1025.0" y="143.54000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0"> </tspan></text>
+<text x="1025.0" y="162.02" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">Plan ranges that never overlap</tspan></text>
+<text x="1025.0" y="180.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">(peering &amp; VPN need it)</tspan></text>
+<text x="1025.0" y="198.98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0"> </tspan></text>
+<text x="1025.0" y="217.45999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">Some subnets need exact names:</tspan></text>
+<text x="1025.0" y="235.93999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">AzureBastionSubnet,</tspan></text>
+<text x="1025.0" y="254.41999999999996" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">GatewaySubnet, AzureFirewallSubnet</tspan></text>
+<text x="1025.0" y="272.9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0"> </tspan></text>
+<text x="1025.0" y="291.38" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">New VNets: subnets are private</tspan></text>
+<text x="1025.0" y="309.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">by default → add NAT gateway</tspan></text>
+<text x="1025.0" y="328.34000000000003" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">for outbound internet</tspan></text>
+</svg>

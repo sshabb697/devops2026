@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t">
+<title id="t">Network Watcher tools mapped to the troubleshooting question they answer</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<rect x="30" y="30" width="365" height="185" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="212" y="85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#323130" text-anchor="middle"><tspan x="212" dy="0">Would the NSG allow this packet?</tspan></text>
+<path d="M212,102 L212,132" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="55" y="138" width="315" height="52" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="212" y="171" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="212" dy="0">IP flow verify</tspan></text>
+<rect x="415" y="30" width="365" height="185" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="597" y="85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#323130" text-anchor="middle"><tspan x="597" dy="0">Which rules really apply to this NIC?</tspan></text>
+<path d="M597,102 L597,132" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="440" y="138" width="315" height="52" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="597" y="171" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="597" dy="0">Effective security rules</tspan></text>
+<rect x="800" y="30" width="365" height="185" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="982" y="85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#323130" text-anchor="middle"><tspan x="982" dy="0">Where does the packet go next?</tspan></text>
+<path d="M982,102 L982,132" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<rect x="825" y="138" width="315" height="52" rx="10" fill="#00786B" stroke="#00786B" stroke-width="2"/>
+<text x="982" y="171" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="982" dy="0">Next hop</tspan></text>
+<rect x="30" y="240" width="365" height="185" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="212" y="295" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#323130" text-anchor="middle"><tspan x="212" dy="0">Can A reach B right now?</tspan></text>
+<path d="M212,312 L212,342" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<rect x="55" y="348" width="315" height="52" rx="10" fill="#00786B" stroke="#00786B" stroke-width="2"/>
+<text x="212" y="381" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="212" dy="0">Connection troubleshoot</tspan></text>
+<rect x="415" y="240" width="365" height="185" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="597" y="295" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#323130" text-anchor="middle"><tspan x="597" dy="0">Is it reachable over time?</tspan></text>
+<path d="M597,312 L597,342" fill="none" stroke="#5C2E91" stroke-width="3" marker-end="url(#ah-purple)" stroke-linejoin="round"/>
+<rect x="440" y="348" width="315" height="52" rx="10" fill="#5C2E91" stroke="#5C2E91" stroke-width="2"/>
+<text x="597" y="381" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="597" dy="0">Connection monitor</tspan></text>
+<rect x="800" y="240" width="365" height="185" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="982" y="295" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#323130" text-anchor="middle"><tspan x="982" dy="0">What traffic actually flowed?</tspan></text>
+<path d="M982,312 L982,342" fill="none" stroke="#5C2E91" stroke-width="3" marker-end="url(#ah-purple)" stroke-linejoin="round"/>
+<rect x="825" y="348" width="315" height="52" rx="10" fill="#5C2E91" stroke="#5C2E91" stroke-width="2"/>
+<text x="982" y="381" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="982" dy="0">VNet flow logs + Traffic analytics</tspan></text>
+<text x="600" y="458" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">NSG flow logs retire 30 Sep 2027 and new ones can&#x27;t be created — use VNet flow logs.</tspan></text>
+</svg>

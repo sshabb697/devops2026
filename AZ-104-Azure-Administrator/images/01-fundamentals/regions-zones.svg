@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" role="img" aria-labelledby="t">
+<title id="t">Region with three availability zones, replicating to its paired region</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="510" fill="#FFFFFF"/>
+<rect x="30" y="30" width="770" height="420" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="145.5" height="28" rx="14" fill="#0078D4"/>
+<text x="118.75" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="118.75" dy="0">Region: East US</tspan></text>
+<rect x="58" y="70" width="225" height="250" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="170" y="102" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="170" dy="0">Availability Zone 1</tspan></text>
+<rect x="121.0" y="133.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<line x1="127.0" y1="143.0" x2="143.0" y2="143.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="148.0" cy="143.0" r="2.0" fill="#243A5E"/>
+<line x1="127.0" y1="155.0" x2="143.0" y2="155.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="148.0" cy="155.0" r="2.0" fill="#243A5E"/>
+<line x1="127.0" y1="167.0" x2="143.0" y2="167.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="148.0" cy="167.0" r="2.0" fill="#243A5E"/>
+<rect x="186.0" y="133.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<line x1="192.0" y1="143.0" x2="208.0" y2="143.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="213.0" cy="143.0" r="2.0" fill="#243A5E"/>
+<line x1="192.0" y1="155.0" x2="208.0" y2="155.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="213.0" cy="155.0" r="2.0" fill="#243A5E"/>
+<line x1="192.0" y1="167.0" x2="208.0" y2="167.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="213.0" cy="167.0" r="2.0" fill="#243A5E"/>
+<text x="170" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="170" dy="0">1+ datacenters</tspan><tspan x="170" dy="1.28em">own power, cooling,</tspan><tspan x="170" dy="1.28em">networking</tspan></text>
+<rect x="151.6" y="269.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="154.79999999999998" y="272.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="166.8" y="294.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="158.8" y="299.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<rect x="303" y="70" width="225" height="250" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="415" y="102" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="415" dy="0">Availability Zone 2</tspan></text>
+<rect x="366.0" y="133.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<line x1="372.0" y1="143.0" x2="388.0" y2="143.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="393.0" cy="143.0" r="2.0" fill="#243A5E"/>
+<line x1="372.0" y1="155.0" x2="388.0" y2="155.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="393.0" cy="155.0" r="2.0" fill="#243A5E"/>
+<line x1="372.0" y1="167.0" x2="388.0" y2="167.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="393.0" cy="167.0" r="2.0" fill="#243A5E"/>
+<rect x="431.0" y="133.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<line x1="437.0" y1="143.0" x2="453.0" y2="143.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="458.0" cy="143.0" r="2.0" fill="#243A5E"/>
+<line x1="437.0" y1="155.0" x2="453.0" y2="155.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="458.0" cy="155.0" r="2.0" fill="#243A5E"/>
+<line x1="437.0" y1="167.0" x2="453.0" y2="167.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="458.0" cy="167.0" r="2.0" fill="#243A5E"/>
+<text x="415" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="415" dy="0">1+ datacenters</tspan><tspan x="415" dy="1.28em">own power, cooling,</tspan><tspan x="415" dy="1.28em">networking</tspan></text>
+<rect x="396.6" y="269.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="399.8" y="272.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="411.8" y="294.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="403.8" y="299.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<rect x="548" y="70" width="225" height="250" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="660" y="102" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="660" dy="0">Availability Zone 3</tspan></text>
+<rect x="611.0" y="133.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<line x1="617.0" y1="143.0" x2="633.0" y2="143.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="638.0" cy="143.0" r="2.0" fill="#243A5E"/>
+<line x1="617.0" y1="155.0" x2="633.0" y2="155.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="638.0" cy="155.0" r="2.0" fill="#243A5E"/>
+<line x1="617.0" y1="167.0" x2="633.0" y2="167.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="638.0" cy="167.0" r="2.0" fill="#243A5E"/>
+<rect x="676.0" y="133.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<line x1="682.0" y1="143.0" x2="698.0" y2="143.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="703.0" cy="143.0" r="2.0" fill="#243A5E"/>
+<line x1="682.0" y1="155.0" x2="698.0" y2="155.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="703.0" cy="155.0" r="2.0" fill="#243A5E"/>
+<line x1="682.0" y1="167.0" x2="698.0" y2="167.0" stroke="#243A5E" stroke-width="2"/>
+<circle cx="703.0" cy="167.0" r="2.0" fill="#243A5E"/>
+<text x="660" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="660" dy="0">1+ datacenters</tspan><tspan x="660" dy="1.28em">own power, cooling,</tspan><tspan x="660" dy="1.28em">networking</tspan></text>
+<rect x="641.6" y="269.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="644.8000000000001" y="272.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="656.8" y="294.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="648.8" y="299.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<rect x="58" y="340" width="715" height="90" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="415.5" y="377.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="415.5" dy="0">Zone-redundant services span all three zones</tspan></text>
+<text x="415.5" y="402.54999999999995" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="415.5" dy="0">ZRS storage · Standard Load Balancer · zone-redundant gateways &amp; databases</tspan></text>
+<rect x="880" y="30" width="290" height="420" rx="14" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="896" y="16" width="202.20000000000002" height="28" rx="14" fill="#605E5C"/>
+<text x="997.1" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="997.1" dy="0">Paired region: West US</tspan></text>
+<rect x="905" y="80" width="240" height="340" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="1025.0" y="173.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="1025.0" dy="0">Secondary copy</tspan></text>
+<text x="1025.0" y="198.85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">GRS / GZRS storage</tspan></text>
+<text x="1025.0" y="218.65" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">replica</tspan></text>
+<text x="1025.0" y="238.45000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0"> </tspan></text>
+<text x="1025.0" y="258.25" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">Site Recovery</tspan></text>
+<text x="1025.0" y="278.05" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">failover target</tspan></text>
+<text x="1025.0" y="297.85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0"> </tspan></text>
+<text x="1025.0" y="317.65000000000003" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">Backup cross-region</tspan></text>
+<text x="1025.0" y="337.45000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1025.0" dy="0">restore</tspan></text>
+<path d="M803,240 L877,240" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<text x="840" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#00786B" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="840" dy="0">geo</tspan></text>
+<text x="600" y="488" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#243A5E" text-anchor="middle"><tspan x="600" dy="0">Zone = survive a datacenter failure  ·  Region pair = survive a regional disaster</tspan></text>
+</svg>

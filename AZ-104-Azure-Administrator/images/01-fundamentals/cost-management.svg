@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t">
+<title id="t">Cost management: see with cost analysis, control with budgets, optimize with Advisor</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="520" fill="#FFFFFF"/>
+<rect x="30" y="30" width="350" height="450" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="80.7" height="28" rx="14" fill="#0078D4"/>
+<text x="86.35" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="86.35" dy="0">1 · See</tspan></text>
+<rect x="55" y="70" width="300" height="210" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="205.0" y="138.1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="205.0" dy="0">Cost analysis</tspan></text>
+<text x="205.0" y="164.05" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="205.0" dy="0">Group by tag, RG, service,</tspan></text>
+<text x="205.0" y="183.85000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="205.0" dy="0">location or meter</tspan></text>
+<text x="205.0" y="203.65000000000003" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="205.0" dy="0">Daily trend + forecast</tspan></text>
+<text x="205.0" y="223.45000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="205.0" dy="0">to month end</tspan></text>
+<rect x="105" y="380" width="30" height="60" rx="3" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<rect x="150" y="345" width="30" height="95" rx="3" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<rect x="195" y="365" width="30" height="75" rx="3" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<rect x="240" y="310" width="30" height="130" rx="3" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<rect x="285" y="330" width="30" height="110" rx="3" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<path d="M90,441 L330,441" fill="none" stroke="#605E5C" stroke-width="2" stroke-linejoin="round"/>
+<text x="205" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="205" dy="0">Cost by tag: Env=Dev</tspan></text>
+<rect x="420" y="30" width="360" height="450" rx="14" fill="#FFFFFF" stroke="#C04E0C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="436" y="16" width="113.10000000000001" height="28" rx="14" fill="#C04E0C"/>
+<text x="492.55" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="492.55" dy="0">2 · Control</tspan></text>
+<rect x="445" y="65" width="310" height="80" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="600.0" y="97.80000000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="600.0" dy="0">Budget</tspan></text>
+<text x="600.0" y="123.75" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="600.0" dy="0">$500 / month on sub-dev</tspan></text>
+<path d="M600,145 L600,172" fill="none" stroke="#C04E0C" stroke-width="2.5" marker-end="url(#ah-orange)" stroke-linejoin="round"/>
+<rect x="445" y="176" width="310" height="110" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="600" y="204" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="600" dy="0">Alert thresholds</tspan></text>
+<rect x="464.66" y="222.0" width="50.68" height="28" rx="14.0" fill="#C04E0C" stroke="#C04E0C" stroke-width="1.5"/>
+<text x="490" y="241.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="490" dy="0">50%</tspan></text>
+<rect x="534.66" y="222.0" width="50.68" height="28" rx="14.0" fill="#C04E0C" stroke="#C04E0C" stroke-width="1.5"/>
+<text x="560" y="241.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="560" dy="0">80%</tspan></text>
+<rect x="608.88" y="222.0" width="58.24" height="28" rx="14.0" fill="#C04E0C" stroke="#C04E0C" stroke-width="1.5"/>
+<text x="638" y="241.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="638" dy="0">100%</tspan></text>
+<rect x="525.0" y="256.0" width="150" height="28" rx="14.0" fill="#C04E0C" stroke="#C04E0C" stroke-width="1.5"/>
+<text x="600" y="275.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">110% forecast</tspan></text>
+<path d="M600,286 L600,313" fill="none" stroke="#C04E0C" stroke-width="2.5" marker-end="url(#ah-orange)" stroke-linejoin="round"/>
+<rect x="445" y="317" width="310" height="85" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="600.0" y="352.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="600.0" dy="0">Action group</tspan></text>
+<text x="600.0" y="378.25" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="600.0" dy="0">email · SMS · Teams webhook · runbook</tspan></text>
+<text x="600" y="440" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#C50F1F" text-anchor="middle"><tspan x="600" dy="0">Budgets only ALERT.</tspan><tspan x="600" dy="1.28em">They don&#x27;t stop resources by themselves.</tspan></text>
+<rect x="820" y="30" width="350" height="450" rx="14" fill="#FFFFFF" stroke="#107C10" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="836" y="16" width="121.2" height="28" rx="14" fill="#107C10"/>
+<text x="896.6" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="896.6" dy="0">3 · Optimize</tspan></text>
+<rect x="845" y="70" width="300" height="390" rx="10" fill="#EAF5EA" stroke="#107C10" stroke-width="2"/>
+<text x="995.0" y="158.79999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#107C10" text-anchor="middle"><tspan x="995.0" dy="0">Azure Advisor · Cost</tspan></text>
+<text x="995.0" y="184.75" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">Right-size or shut down</tspan></text>
+<text x="995.0" y="204.55" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">idle VMs</tspan></text>
+<text x="995.0" y="224.35000000000002" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0"> </tspan></text>
+<text x="995.0" y="244.15000000000003" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">Delete unattached disks</tspan></text>
+<text x="995.0" y="263.95000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">and public IPs</tspan></text>
+<text x="995.0" y="283.75000000000006" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0"> </tspan></text>
+<text x="995.0" y="303.55000000000007" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">Reservations &amp; savings</tspan></text>
+<text x="995.0" y="323.3500000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">plans for steady load</tspan></text>
+<text x="995.0" y="343.1500000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0"> </tspan></text>
+<text x="995.0" y="362.9500000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">Azure Hybrid Benefit for</tspan></text>
+<text x="995.0" y="382.7500000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="995.0" dy="0">existing Windows/SQL licenses</tspan></text>
+</svg>

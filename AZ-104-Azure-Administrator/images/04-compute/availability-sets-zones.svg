@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t">
+<title id="t">Availability sets spread VMs across fault and update domains; availability zones spread them across datacenters</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="520" fill="#FFFFFF"/>
+<rect x="30" y="30" width="560" height="400" rx="14" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="348.0" height="28" rx="14" fill="#605E5C"/>
+<text x="220.0" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="220.0" dy="0">Availability set — inside one datacenter</tspan></text>
+<rect x="55" y="70" width="160" height="290" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="135" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="135" dy="0">Fault domain 0</tspan></text>
+<text x="135" y="122" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="135" dy="0">rack: power + switch</tspan></text>
+<rect x="116.6" y="154.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="119.8" y="157.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="131.8" y="179.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="123.8" y="184.4" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<text x="135" y="215" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="135" dy="0">VM1 · UD0</tspan></text>
+<rect x="116.6" y="249.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="119.8" y="252.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="131.8" y="274.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="123.8" y="279.40000000000003" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<text x="135" y="310" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="135" dy="0">VM4 · UD3</tspan></text>
+<rect x="235" y="70" width="160" height="290" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="315" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="315" dy="0">Fault domain 1</tspan></text>
+<text x="315" y="122" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="315" dy="0">rack: power + switch</tspan></text>
+<rect x="296.6" y="154.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="299.8" y="157.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="311.8" y="179.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="303.8" y="184.4" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<text x="315" y="215" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="315" dy="0">VM2 · UD1</tspan></text>
+<rect x="415" y="70" width="160" height="290" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="495" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="495" dy="0">Fault domain 2</tspan></text>
+<text x="495" y="122" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="495" dy="0">rack: power + switch</tspan></text>
+<rect x="476.6" y="154.0" width="36.800000000000004" height="25.6" rx="2.4000000000000004" fill="#0078D4"/>
+<rect x="479.8" y="157.2" width="30.400000000000006" height="19.200000000000003" rx="1.6" fill="#FFFFFF" opacity="0.25"/>
+<rect x="491.8" y="179.6" width="6.4" height="4.800000000000001" fill="#0078D4"/>
+<rect x="483.8" y="184.4" width="22.400000000000002" height="2.4000000000000004" rx="1" fill="#0078D4"/>
+<text x="495" y="215" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="495" dy="0">VM3 · UD2</tspan></text>
+<text x="310" y="395" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="310" dy="0">SLA 99.95%</tspan></text>
+<text x="310" y="420" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="310" dy="0">up to 3 fault domains · up to 20 update domains</tspan></text>
+<rect x="610" y="30" width="560" height="400" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="626" y="16" width="356.1" height="28" rx="14" fill="#0078D4"/>
+<text x="804.05" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="804.05" dy="0">Availability zones — separate datacenters</tspan></text>
+<rect x="635" y="70" width="160" height="290" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="715" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="715" dy="0">Zone 1</tspan></text>
+<rect x="699.7" y="140.2" width="30.6" height="39.6" rx="3.6" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+<line x1="705.1" y1="149.2" x2="719.5000000000001" y2="149.2" stroke="#0078D4" stroke-width="2"/>
+<circle cx="724.0000000000001" cy="149.2" r="1.8" fill="#0078D4"/>
+<line x1="705.1" y1="160.0" x2="719.5000000000001" y2="160.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="724.0000000000001" cy="160.0" r="1.8" fill="#0078D4"/>
+<line x1="705.1" y1="170.79999999999998" x2="719.5000000000001" y2="170.79999999999998" stroke="#0078D4" stroke-width="2"/>
+<circle cx="724.0000000000001" cy="170.79999999999998" r="1.8" fill="#0078D4"/>
+<rect x="694.3" y="237.0" width="41.4" height="28.8" rx="2.7" fill="#0078D4"/>
+<rect x="697.9" y="240.6" width="34.199999999999996" height="21.6" rx="1.8" fill="#FFFFFF" opacity="0.25"/>
+<rect x="711.4" y="265.8" width="7.2" height="5.4" fill="#0078D4"/>
+<rect x="702.4" y="271.2" width="25.2" height="2.7" rx="1" fill="#0078D4"/>
+<text x="715" y="305" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="715" dy="0">VM1</tspan></text>
+<rect x="815" y="70" width="160" height="290" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="895" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="895" dy="0">Zone 2</tspan></text>
+<rect x="879.7" y="140.2" width="30.6" height="39.6" rx="3.6" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+<line x1="885.1" y1="149.2" x2="899.5000000000001" y2="149.2" stroke="#0078D4" stroke-width="2"/>
+<circle cx="904.0000000000001" cy="149.2" r="1.8" fill="#0078D4"/>
+<line x1="885.1" y1="160.0" x2="899.5000000000001" y2="160.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="904.0000000000001" cy="160.0" r="1.8" fill="#0078D4"/>
+<line x1="885.1" y1="170.79999999999998" x2="899.5000000000001" y2="170.79999999999998" stroke="#0078D4" stroke-width="2"/>
+<circle cx="904.0000000000001" cy="170.79999999999998" r="1.8" fill="#0078D4"/>
+<rect x="874.3" y="237.0" width="41.4" height="28.8" rx="2.7" fill="#0078D4"/>
+<rect x="877.9" y="240.6" width="34.199999999999996" height="21.6" rx="1.8" fill="#FFFFFF" opacity="0.25"/>
+<rect x="891.4" y="265.8" width="7.2" height="5.4" fill="#0078D4"/>
+<rect x="882.4" y="271.2" width="25.2" height="2.7" rx="1" fill="#0078D4"/>
+<text x="895" y="305" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="895" dy="0">VM2</tspan></text>
+<rect x="995" y="70" width="160" height="290" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="1075" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="1075" dy="0">Zone 3</tspan></text>
+<rect x="1059.7" y="140.2" width="30.6" height="39.6" rx="3.6" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+<line x1="1065.1000000000001" y1="149.2" x2="1079.5" y2="149.2" stroke="#0078D4" stroke-width="2"/>
+<circle cx="1084.0" cy="149.2" r="1.8" fill="#0078D4"/>
+<line x1="1065.1000000000001" y1="160.0" x2="1079.5" y2="160.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="1084.0" cy="160.0" r="1.8" fill="#0078D4"/>
+<line x1="1065.1000000000001" y1="170.79999999999998" x2="1079.5" y2="170.79999999999998" stroke="#0078D4" stroke-width="2"/>
+<circle cx="1084.0" cy="170.79999999999998" r="1.8" fill="#0078D4"/>
+<rect x="1054.3" y="237.0" width="41.4" height="28.8" rx="2.7" fill="#0078D4"/>
+<rect x="1057.8999999999999" y="240.6" width="34.199999999999996" height="21.6" rx="1.8" fill="#FFFFFF" opacity="0.25"/>
+<rect x="1071.4" y="265.8" width="7.2" height="5.4" fill="#0078D4"/>
+<rect x="1062.4" y="271.2" width="25.2" height="2.7" rx="1" fill="#0078D4"/>
+<text x="1075" y="305" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="1075" dy="0">VM3</tspan></text>
+<text x="890" y="395" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="890" dy="0">SLA 99.99%</tspan></text>
+<text x="890" y="420" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="890" dy="0">survives a whole datacenter outage</tspan></text>
+<text x="600" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Single VM with Premium SSD / Ultra disks: 99.9%.  Prefer zones where the region supports them.</tspan></text>
+<text x="600" y="502" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Update domain = rebooted together during planned maintenance · Fault domain = shares power &amp; network</tspan></text>
+</svg>

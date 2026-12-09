@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t">
+<title id="t">Every Azure request passes Entra ID, RBAC, Azure Policy and resource lock checks</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<rect x="20" y="140" width="140" height="140" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="90.0" y="193.62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="90.0" dy="0">Your request</tspan></text>
+<text x="90.0" y="218.02" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="90.0" dy="0">portal · CLI</tspan></text>
+<text x="90.0" y="236.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="90.0" dy="0">template</tspan></text>
+<rect x="190" y="120" width="205" height="180" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="292.5" y="193.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="292.5" dy="0">Entra ID</tspan></text>
+<text x="292.5" y="214.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="292.5" dy="0">Who are you?</tspan></text>
+<text x="292.5" y="239.46000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="292.5" dy="0">sign-in + MFA</tspan></text>
+<path d="M292,302 L292,345" fill="none" stroke="#C50F1F" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah-red)" stroke-linejoin="round"/>
+<rect x="190" y="350" width="205" height="56" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="292" y="384" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#C50F1F" text-anchor="middle" xml:space="preserve"><tspan x="292" dy="0">Not signed in / MFA</tspan></text>
+<path d="M162,210 L187,210" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<rect x="420" y="120" width="205" height="180" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="522.5" y="193.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="522.5" dy="0">Azure RBAC</tspan></text>
+<text x="522.5" y="214.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="522.5" dy="0">Are you allowed?</tspan></text>
+<text x="522.5" y="239.46000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="522.5" dy="0">role at this scope</tspan></text>
+<path d="M522,302 L522,345" fill="none" stroke="#C50F1F" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah-red)" stroke-linejoin="round"/>
+<rect x="420" y="350" width="205" height="56" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="522" y="384" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#C50F1F" text-anchor="middle" xml:space="preserve"><tspan x="522" dy="0">AuthorizationFailed</tspan></text>
+<path d="M397,210 L417,210" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<rect x="650" y="120" width="205" height="180" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="752.5" y="193.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="752.5" dy="0">Azure Policy</tspan></text>
+<text x="752.5" y="214.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="752.5" dy="0">Is this config OK?</tspan></text>
+<text x="752.5" y="239.46000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="752.5" dy="0">Deny / Audit / Modify</tspan></text>
+<path d="M752,302 L752,345" fill="none" stroke="#C50F1F" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah-red)" stroke-linejoin="round"/>
+<rect x="650" y="350" width="205" height="56" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="752" y="384" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#C50F1F" text-anchor="middle" xml:space="preserve"><tspan x="752" dy="0">RequestDisallowedByPolicy</tspan></text>
+<path d="M627,210 L647,210" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<rect x="880" y="120" width="205" height="180" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="982.5" y="193.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="982.5" dy="0">Resource lock</tspan></text>
+<text x="982.5" y="214.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="982.5" dy="0">Is it locked?</tspan></text>
+<text x="982.5" y="239.46000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="982.5" dy="0">CanNotDelete / ReadOnly</tspan></text>
+<path d="M982,302 L982,345" fill="none" stroke="#C50F1F" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah-red)" stroke-linejoin="round"/>
+<rect x="880" y="350" width="205" height="56" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="982" y="384" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#C50F1F" text-anchor="middle" xml:space="preserve"><tspan x="982" dy="0">ScopeLocked</tspan></text>
+<path d="M857,210 L877,210" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<path d="M1097,210 L1122,210" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<circle cx="1150" cy="210" r="22" fill="#107C10"/>
+<path d="M1140.1,210 l7.04,7.699999999999999 l13.2,-15.399999999999999" fill="none" stroke="#FFFFFF" stroke-width="4.84" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1150" y="255" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#107C10" text-anchor="middle"><tspan x="1150" dy="0">Done</tspan></text>
+<text x="600" y="60" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="600" dy="0">Every create / update / delete goes through the same gates</tspan></text>
+<text x="600" y="448" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Tags never block anything: they organize and allocate cost (Policy can require them).</tspan></text>
+</svg>

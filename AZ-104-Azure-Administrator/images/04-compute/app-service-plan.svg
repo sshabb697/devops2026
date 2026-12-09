@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+<title id="t">App Service plan hosts apps on shared instances; scale up versus scale out; pricing tiers</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="500" fill="#FFFFFF"/>
+<rect x="30" y="40" width="700" height="330" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="26" width="469.50000000000006" height="28" rx="14" fill="#0078D4"/>
+<text x="280.75" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="280.75" dy="0">App Service plan: asp-web  (Linux · P1v3 · 3 instances)</tspan></text>
+<rect x="60" y="80" width="200" height="220" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<rect x="143.0" y="103.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+<line x1="149.0" y1="113.0" x2="165.0" y2="113.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="170.0" cy="113.0" r="2.0" fill="#0078D4"/>
+<line x1="149.0" y1="125.0" x2="165.0" y2="125.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="170.0" cy="125.0" r="2.0" fill="#0078D4"/>
+<line x1="149.0" y1="137.0" x2="165.0" y2="137.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="170.0" cy="137.0" r="2.0" fill="#0078D4"/>
+<text x="160" y="175" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="160" dy="0">instance 1</tspan></text>
+<rect x="85.0" y="201.0" width="150" height="28" rx="14.0" fill="#0078D4" stroke="#0078D4" stroke-width="1.5"/>
+<text x="160" y="220.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="160" dy="0">app-web</tspan></text>
+<rect x="85.0" y="246.0" width="150" height="28" rx="14.0" fill="#00786B" stroke="#00786B" stroke-width="1.5"/>
+<text x="160" y="265.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="160" dy="0">app-api</tspan></text>
+<rect x="280" y="80" width="200" height="220" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<rect x="363.0" y="103.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+<line x1="369.0" y1="113.0" x2="385.0" y2="113.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="390.0" cy="113.0" r="2.0" fill="#0078D4"/>
+<line x1="369.0" y1="125.0" x2="385.0" y2="125.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="390.0" cy="125.0" r="2.0" fill="#0078D4"/>
+<line x1="369.0" y1="137.0" x2="385.0" y2="137.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="390.0" cy="137.0" r="2.0" fill="#0078D4"/>
+<text x="380" y="175" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="380" dy="0">instance 2</tspan></text>
+<rect x="305.0" y="201.0" width="150" height="28" rx="14.0" fill="#0078D4" stroke="#0078D4" stroke-width="1.5"/>
+<text x="380" y="220.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="380" dy="0">app-web</tspan></text>
+<rect x="305.0" y="246.0" width="150" height="28" rx="14.0" fill="#00786B" stroke="#00786B" stroke-width="1.5"/>
+<text x="380" y="265.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="380" dy="0">app-api</tspan></text>
+<rect x="500" y="80" width="200" height="220" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<rect x="583.0" y="103.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+<line x1="589.0" y1="113.0" x2="605.0" y2="113.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="610.0" cy="113.0" r="2.0" fill="#0078D4"/>
+<line x1="589.0" y1="125.0" x2="605.0" y2="125.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="610.0" cy="125.0" r="2.0" fill="#0078D4"/>
+<line x1="589.0" y1="137.0" x2="605.0" y2="137.0" stroke="#0078D4" stroke-width="2"/>
+<circle cx="610.0" cy="137.0" r="2.0" fill="#0078D4"/>
+<text x="600" y="175" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="600" dy="0">instance 3</tspan></text>
+<rect x="525.0" y="201.0" width="150" height="28" rx="14.0" fill="#0078D4" stroke="#0078D4" stroke-width="1.5"/>
+<text x="600" y="220.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">app-web</tspan></text>
+<rect x="525.0" y="246.0" width="150" height="28" rx="14.0" fill="#00786B" stroke="#00786B" stroke-width="1.5"/>
+<text x="600" y="265.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="600" dy="0">app-api</tspan></text>
+<text x="380" y="345" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="380" dy="0">All apps in a plan run on all its instances — and share its cost</tspan></text>
+<rect x="770" y="40" width="400" height="150" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="970.0" y="89.97999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="970.0" dy="0">Scale UP = bigger tier</tspan></text>
+<text x="970.0" y="114.97999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">B1 → S1 → P1v3</tspan></text>
+<text x="970.0" y="133.46" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">more CPU / RAM per instance</tspan></text>
+<text x="970.0" y="151.94" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">unlocks features (slots, autoscale)</tspan></text>
+<rect x="770" y="220" width="400" height="150" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="970.0" y="269.98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="970.0" dy="0">Scale OUT = more instances</tspan></text>
+<text x="970.0" y="294.98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">manual instance count</tspan></text>
+<text x="970.0" y="313.46000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">rule-based autoscale (Standard +)</tspan></text>
+<text x="970.0" y="331.94000000000005" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="970.0" dy="0">automatic scaling (Premium v2/v3)</tspan></text>
+<rect x="30" y="400" width="215" height="80" rx="10" fill="#605E5C" stroke="#605E5C" stroke-width="2"/>
+<text x="137.5" y="433.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="137.5" dy="0">Free / Shared</tspan></text>
+<text x="137.5" y="456.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="137.5" dy="0">learning · no SLA</tspan></text>
+<rect x="260" y="400" width="215" height="80" rx="10" fill="#0078D4" stroke="#0078D4" stroke-width="2"/>
+<text x="367.5" y="433.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="367.5" dy="0">Basic</tspan></text>
+<text x="367.5" y="456.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="367.5" dy="0">dedicated · manual scale</tspan></text>
+<rect x="490" y="400" width="215" height="80" rx="10" fill="#00786B" stroke="#00786B" stroke-width="2"/>
+<text x="597.5" y="433.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="597.5" dy="0">Standard</tspan></text>
+<text x="597.5" y="456.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="597.5" dy="0">autoscale · slots</tspan></text>
+<rect x="720" y="400" width="215" height="80" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="827.5" y="433.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="827.5" dy="0">Premium v3</tspan></text>
+<text x="827.5" y="456.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="827.5" dy="0">more scale &amp; slots</tspan></text>
+<rect x="950" y="400" width="215" height="80" rx="10" fill="#5C2E91" stroke="#5C2E91" stroke-width="2"/>
+<text x="1057.5" y="433.52000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1057.5" dy="0">Isolated v2</tspan></text>
+<text x="1057.5" y="456.97" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="1057.5" dy="0">single-tenant ASE</tspan></text>
+</svg>

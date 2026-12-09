@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t">
+<title id="t">User-defined route sends subnet traffic through Azure Firewall</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<rect x="30" y="30" width="680" height="410" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="137.4" height="28" rx="14" fill="#0078D4"/>
+<text x="114.7" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="114.7" dy="0">vnet-hub-spoke</tspan></text>
+<rect x="55" y="70" width="300" height="200" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="71" y="56" width="80.16" height="28" rx="14" fill="#00786B"/>
+<text x="111.08" y="75" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="111.08" dy="0">snet-app</tspan></text>
+<rect x="182.0" y="130.0" width="46.0" height="32.0" rx="3.0" fill="#0078D4"/>
+<rect x="186.0" y="134.0" width="38.0" height="24.0" rx="2.0" fill="#FFFFFF" opacity="0.25"/>
+<rect x="201.0" y="162.0" width="8.0" height="6.0" fill="#0078D4"/>
+<rect x="191.0" y="168.0" width="28.0" height="3.0" rx="1" fill="#0078D4"/>
+<text x="205" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="205" dy="0">vm-web-01</tspan></text>
+<rect x="410" y="70" width="275" height="200" rx="14" fill="#FFFFFF" stroke="#C50F1F" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="426" y="56" width="157.38" height="28" rx="14" fill="#C50F1F"/>
+<text x="504.69" y="75" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="504.69" dy="0">AzureFirewallSubnet</tspan></text>
+<rect x="435" y="110" width="225" height="110" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<text x="547.5" y="149.94" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#C50F1F" text-anchor="middle"><tspan x="547.5" dy="0">Azure Firewall</tspan></text>
+<text x="547.5" y="173.39" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="547.5" dy="0">private IP 10.0.0.4</tspan></text>
+<text x="547.5" y="190.54999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="547.5" dy="0">inspect + allow/deny</tspan></text>
+<path d="M240,150 L431,150" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<text x="335" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#107C10" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="335" dy="0">all traffic</tspan></text>
+<circle cx="940" cy="150" r="34" fill="#FFFFFF" stroke="#0078D4" stroke-width="2.5"/>
+<ellipse cx="940" cy="150" rx="15.3" ry="34" fill="none" stroke="#0078D4" stroke-width="2"/>
+<line x1="906" y1="150" x2="974" y2="150" stroke="#0078D4" stroke-width="2"/>
+<path d="M910.42,133.0 H969.58 M910.42,167.0 H969.58" stroke="#0078D4" stroke-width="1.5"/>
+<text x="940" y="205" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="940" dy="0">Internet</tspan></text>
+<path d="M663,150 L902,150" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<rect x="55" y="290" width="630" height="140" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="370.0" y="321.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="370.0" dy="0">Route table rt-app  (associated to snet-app)</tspan></text>
+<rect x="75" y="340" width="590" height="32" rx="6" fill="#FFFFFF" stroke="#605E5C" stroke-width="2"/>
+<text x="90" y="362" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="600" fill="#201F1E" text-anchor="start" xml:space="preserve"><tspan x="90" dy="0">0.0.0.0/0</tspan></text>
+<text x="260" y="362" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="start"><tspan x="260" dy="0">Virtual appliance</tspan></text>
+<text x="500" y="362" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="600" fill="#201F1E" text-anchor="start" xml:space="preserve"><tspan x="500" dy="0">10.0.0.4</tspan></text>
+<rect x="75" y="380" width="590" height="32" rx="6" fill="#FFFFFF" stroke="#605E5C" stroke-width="2"/>
+<text x="90" y="402" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="600" fill="#201F1E" text-anchor="start" xml:space="preserve"><tspan x="90" dy="0">10.2.0.0/16</tspan></text>
+<text x="260" y="402" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="start"><tspan x="260" dy="0">Virtual appliance</tspan></text>
+<text x="500" y="402" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="600" fill="#201F1E" text-anchor="start" xml:space="preserve"><tspan x="500" dy="0">10.0.0.4</tspan></text>
+<rect x="760" y="240" width="410" height="200" rx="10" fill="#FFF6D6" stroke="#8A6100" stroke-width="2"/>
+<text x="965.0" y="286.96" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#8A6100" text-anchor="middle"><tspan x="965.0" dy="0">How Azure picks a route</tspan></text>
+<text x="965.0" y="311.66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="965.0" dy="0">1  Longest prefix wins (/24 beats /16)</tspan></text>
+<text x="965.0" y="330.14000000000004" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="965.0" dy="0">2  Same prefix: UDR &gt; BGP &gt; system</tspan></text>
+<text x="965.0" y="348.62000000000006" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="965.0" dy="0">Next hops: Virtual appliance · VNet gateway</tspan></text>
+<text x="965.0" y="367.1000000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="965.0" dy="0">· VNet · Internet · None (drop)</tspan></text>
+<text x="965.0" y="385.5800000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="965.0" dy="0">Check: NIC → Effective routes</tspan></text>
+<text x="965.0" y="404.0600000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="965.0" dy="0">or Network Watcher → Next hop</tspan></text>
+</svg>

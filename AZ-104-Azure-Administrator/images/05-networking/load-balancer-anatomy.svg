@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t">
+<title id="t">Azure Load Balancer components and a troubleshooting checklist</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="520" fill="#FFFFFF"/>
+<circle cx="60" cy="150" r="30" fill="#FFFFFF" stroke="#0078D4" stroke-width="2.5"/>
+<ellipse cx="60" cy="150" rx="13.5" ry="30" fill="none" stroke="#0078D4" stroke-width="2"/>
+<line x1="30" y1="150" x2="90" y2="150" stroke="#0078D4" stroke-width="2"/>
+<path d="M33.9,135.0 H86.1 M33.9,165.0 H86.1" stroke="#0078D4" stroke-width="1.5"/>
+<text x="60" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="60" dy="0">clients</tspan></text>
+<path d="M93,150 L143,150" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="150" y="40" width="600" height="230" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="166" y="26" width="202.20000000000002" height="28" rx="14" fill="#0078D4"/>
+<text x="267.1" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="267.1" dy="0">lb-web  (Standard SKU)</tspan></text>
+<rect x="170" y="90" width="170" height="120" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="255.0" y="126.06" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="255.0" dy="0">Frontend IP</tspan></text>
+<text x="255.0" y="149.20999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="255.0" dy="0">public 20.x.x.x</tspan></text>
+<text x="255.0" y="166.36999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="255.0" dy="0">or internal</tspan></text>
+<text x="255.0" y="183.52999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="255.0" dy="0">10.0.1.100</tspan></text>
+<path d="M343,150 L373,150" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="376" y="70" width="170" height="80" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="461.0" y="103.22" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="461.0" dy="0">LB rule</tspan></text>
+<text x="461.0" y="126.36999999999999" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="461.0" dy="0">TCP 80 → 80</tspan></text>
+<rect x="376" y="165" width="170" height="80" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="461.0" y="198.22" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="461.0" dy="0">Health probe</tspan></text>
+<text x="461.0" y="221.36999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="461.0" dy="0">HTTP /health · 5 s</tspan></text>
+<path d="M549,110 L575,110" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="578" y="70" width="155" height="175" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="655.5" y="142.14000000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="655.5" dy="0">Backend pool</tspan></text>
+<text x="655.5" y="165.29" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="655.5" dy="0">NICs / IPs in</tspan></text>
+<text x="655.5" y="182.45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="655.5" dy="0">ONE VNet</tspan></text>
+<path d="M753,150 L797,150" fill="none" stroke="#0078D4" stroke-width="3" marker-end="url(#ah-blue)" stroke-linejoin="round"/>
+<rect x="800" y="50" width="370" height="62" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="826.2" y="71.0" width="27.599999999999998" height="19.2" rx="1.7999999999999998" fill="#00786B"/>
+<rect x="828.6" y="73.4" width="22.799999999999997" height="14.399999999999999" rx="1.2" fill="#FFFFFF" opacity="0.25"/>
+<rect x="837.6" y="90.2" width="4.8" height="3.5999999999999996" fill="#00786B"/>
+<rect x="831.6" y="93.8" width="16.8" height="1.7999999999999998" rx="1" fill="#00786B"/>
+<text x="880" y="77" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="880" dy="0">vm-web-01</tspan></text>
+<text x="880" y="98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="start"><tspan x="880" dy="0">healthy</tspan></text>
+<circle cx="1140" cy="81" r="14" fill="#107C10"/>
+<path d="M1133.7,81 l4.48,4.8999999999999995 l8.4,-9.799999999999999" fill="none" stroke="#FFFFFF" stroke-width="3.08" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="800" y="125" width="370" height="62" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<rect x="826.2" y="146.0" width="27.599999999999998" height="19.2" rx="1.7999999999999998" fill="#00786B"/>
+<rect x="828.6" y="148.4" width="22.799999999999997" height="14.399999999999999" rx="1.2" fill="#FFFFFF" opacity="0.25"/>
+<rect x="837.6" y="165.2" width="4.8" height="3.5999999999999996" fill="#00786B"/>
+<rect x="831.6" y="168.79999999999998" width="16.8" height="1.7999999999999998" rx="1" fill="#00786B"/>
+<text x="880" y="152" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="880" dy="0">vm-web-02</tspan></text>
+<text x="880" y="173" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="start"><tspan x="880" dy="0">healthy</tspan></text>
+<circle cx="1140" cy="156" r="14" fill="#107C10"/>
+<path d="M1133.7,156 l4.48,4.8999999999999995 l8.4,-9.799999999999999" fill="none" stroke="#FFFFFF" stroke-width="3.08" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="800" y="200" width="370" height="62" rx="10" fill="#FDECEE" stroke="#C50F1F" stroke-width="2"/>
+<rect x="826.2" y="221.0" width="27.599999999999998" height="19.2" rx="1.7999999999999998" fill="#C50F1F"/>
+<rect x="828.6" y="223.4" width="22.799999999999997" height="14.399999999999999" rx="1.2" fill="#FFFFFF" opacity="0.25"/>
+<rect x="837.6" y="240.2" width="4.8" height="3.5999999999999996" fill="#C50F1F"/>
+<rect x="831.6" y="243.79999999999998" width="16.8" height="1.7999999999999998" rx="1" fill="#C50F1F"/>
+<text x="880" y="227" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="880" dy="0">vm-web-03</tspan></text>
+<text x="880" y="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#C50F1F" text-anchor="start"><tspan x="880" dy="0">probe failing → gets no traffic</tspan></text>
+<circle cx="1140" cy="231" r="14" fill="#C50F1F"/>
+<path d="M1134.68,225.68 L1145.32,236.32 M1145.32,225.68 L1134.68,236.32" stroke="#FFFFFF" stroke-width="3.08" stroke-linecap="round"/>
+<rect x="30" y="300" width="1140" height="195" rx="14" fill="#FFFFFF" stroke="#C04E0C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="286" width="323.70000000000005" height="28" rx="14" fill="#C04E0C"/>
+<text x="207.85000000000002" y="305" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="207.85000000000002" dy="0">LB &#x27;not working&#x27;? Check in this order</tspan></text>
+<text x="60" y="350" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="60" dy="0">1  Health probe status metric (are backends healthy?)</tspan></text>
+<text x="620" y="350" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="620" dy="0">2  App actually listening on the backend port</tspan></text>
+<text x="60" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="60" dy="0">3  NSG allows client traffic AND the AzureLoadBalancer tag</tspan></text>
+<text x="620" y="398" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="620" dy="0">4  Standard SKU is closed by default — NSG must allow</tspan></text>
+<text x="60" y="446" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="60" dy="0">5  Internal LB: test from inside the VNet / peered VNet</tspan></text>
+<text x="620" y="446" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#201F1E" text-anchor="start"><tspan x="620" dy="0">6  Outbound needs NAT gateway or outbound rules</tspan></text>
+</svg>

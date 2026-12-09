@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t">
+<title id="t">Azure Site Recovery replicates VMs to a secondary region and fails over</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<rect x="30" y="30" width="430" height="250" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="210.3" height="28" rx="14" fill="#0078D4"/>
+<text x="151.15" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="151.15" dy="0">Primary region: East US</tspan></text>
+<rect x="87.0" y="90.0" width="46.0" height="32.0" rx="3.0" fill="#0078D4"/>
+<rect x="91.0" y="94.0" width="38.0" height="24.0" rx="2.0" fill="#FFFFFF" opacity="0.25"/>
+<rect x="106.0" y="122.0" width="8.0" height="6.0" fill="#0078D4"/>
+<rect x="96.0" y="128.0" width="28.0" height="3.0" rx="1" fill="#0078D4"/>
+<text x="110" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="110" dy="0">web</tspan></text>
+<path d="M97.0,199.0 L97.0,231.0 A13.0,4.333333333333333 0 0 0 123.0,231.0 L123.0,199.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="110" cy="199.0" rx="13.0" ry="4.333333333333333" fill="#0078D4"/>
+<rect x="207.0" y="90.0" width="46.0" height="32.0" rx="3.0" fill="#0078D4"/>
+<rect x="211.0" y="94.0" width="38.0" height="24.0" rx="2.0" fill="#FFFFFF" opacity="0.25"/>
+<rect x="226.0" y="122.0" width="8.0" height="6.0" fill="#0078D4"/>
+<rect x="216.0" y="128.0" width="28.0" height="3.0" rx="1" fill="#0078D4"/>
+<text x="230" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="230" dy="0">app</tspan></text>
+<path d="M217.0,199.0 L217.0,231.0 A13.0,4.333333333333333 0 0 0 243.0,231.0 L243.0,199.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="230" cy="199.0" rx="13.0" ry="4.333333333333333" fill="#0078D4"/>
+<rect x="327.0" y="90.0" width="46.0" height="32.0" rx="3.0" fill="#0078D4"/>
+<rect x="331.0" y="94.0" width="38.0" height="24.0" rx="2.0" fill="#FFFFFF" opacity="0.25"/>
+<rect x="346.0" y="122.0" width="8.0" height="6.0" fill="#0078D4"/>
+<rect x="336.0" y="128.0" width="28.0" height="3.0" rx="1" fill="#0078D4"/>
+<text x="350" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="350" dy="0">db</tspan></text>
+<path d="M337.0,199.0 L337.0,231.0 A13.0,4.333333333333333 0 0 0 363.0,231.0 L363.0,199.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="350" cy="199.0" rx="13.0" ry="4.333333333333333" fill="#0078D4"/>
+<rect x="740" y="30" width="430" height="250" rx="14" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="756" y="16" width="226.5" height="28" rx="14" fill="#605E5C"/>
+<text x="869.25" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="869.25" dy="0">Secondary region: West US</tspan></text>
+<rect x="780" y="80" width="100" height="90" rx="10" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="830" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="830" dy="0">VM after</tspan></text>
+<text x="830" y="146" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="830" dy="0">failover</tspan></text>
+<path d="M817.0,199.0 L817.0,231.0 A13.0,4.333333333333333 0 0 0 843.0,231.0 L843.0,199.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="830" cy="199.0" rx="13.0" ry="4.333333333333333" fill="#605E5C"/>
+<rect x="900" y="80" width="100" height="90" rx="10" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="950" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="950" dy="0">VM after</tspan></text>
+<text x="950" y="146" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="950" dy="0">failover</tspan></text>
+<path d="M937.0,199.0 L937.0,231.0 A13.0,4.333333333333333 0 0 0 963.0,231.0 L963.0,199.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="950" cy="199.0" rx="13.0" ry="4.333333333333333" fill="#605E5C"/>
+<rect x="1020" y="80" width="100" height="90" rx="10" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1070" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="1070" dy="0">VM after</tspan></text>
+<text x="1070" y="146" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="1070" dy="0">failover</tspan></text>
+<path d="M1057.0,199.0 L1057.0,231.0 A13.0,4.333333333333333 0 0 0 1083.0,231.0 L1083.0,199.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="1070" cy="199.0" rx="13.0" ry="4.333333333333333" fill="#605E5C"/>
+<path d="M463,200 L737,200" fill="none" stroke="#5C2E91" stroke-width="4" marker-end="url(#ah-purple)" stroke-linejoin="round"/>
+<text x="600" y="185" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#5C2E91" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="600" dy="0">continuous replication</tspan></text>
+<text x="600" y="235" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5C2E91" text-anchor="middle"><tspan x="600" dy="0">recovery points:</tspan><tspan x="600" dy="1.28em">crash- &amp; app-consistent</tspan></text>
+<rect x="30" y="330" width="175" height="90" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="117.5" y="368.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="117.5" dy="0">Enable replication</tspan></text>
+<text x="117.5" y="391.37" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="117.5" dy="0">into vault</tspan></text>
+<circle cx="50" cy="330" r="14" fill="#243A5E"/>
+<text x="50" y="335.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="50" dy="0">1</tspan></text>
+<path d="M207,375 L221,375" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="223" y="330" width="175" height="90" rx="10" fill="#5C2E91" stroke="#5C2E91" stroke-width="2"/>
+<text x="310.5" y="368.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="310.5" dy="0">Test failover</tspan></text>
+<text x="310.5" y="391.37" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="310.5" dy="0">isolated VNet</tspan></text>
+<circle cx="243" cy="330" r="14" fill="#243A5E"/>
+<text x="243" y="335.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="243" dy="0">2</tspan></text>
+<path d="M400,375 L414,375" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="416" y="330" width="175" height="90" rx="10" fill="#5C2E91" stroke="#5C2E91" stroke-width="2"/>
+<text x="503.5" y="368.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="503.5" dy="0">Failover</tspan></text>
+<text x="503.5" y="391.37" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="503.5" dy="0">pick a point</tspan></text>
+<circle cx="436" cy="330" r="14" fill="#243A5E"/>
+<text x="436" y="335.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="436" dy="0">3</tspan></text>
+<path d="M593,375 L607,375" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="609" y="330" width="175" height="90" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="696.5" y="368.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="696.5" dy="0">Commit</tspan></text>
+<text x="696.5" y="391.37" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="696.5" dy="0">lock it in</tspan></text>
+<circle cx="629" cy="330" r="14" fill="#243A5E"/>
+<text x="629" y="335.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="629" dy="0">4</tspan></text>
+<path d="M786,375 L800,375" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="802" y="330" width="175" height="90" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="889.5" y="368.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="889.5" dy="0">Re-protect</tspan></text>
+<text x="889.5" y="391.37" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="889.5" dy="0">reverse sync</tspan></text>
+<circle cx="822" cy="330" r="14" fill="#243A5E"/>
+<text x="822" y="335.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="822" dy="0">5</tspan></text>
+<path d="M979,375 L993,375" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<rect x="995" y="330" width="175" height="90" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="1082.5" y="368.21999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="1082.5" dy="0">Failback</tspan></text>
+<text x="1082.5" y="391.37" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1082.5" dy="0">go home</tspan></text>
+<circle cx="1015" cy="330" r="14" fill="#243A5E"/>
+<text x="1015" y="335.04" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1015" dy="0">6</tspan></text>
+<text x="600" y="455" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Recovery plan = which VMs fail over, in what order, with which scripts. Test failover never touches production.</tspan></text>
+</svg>

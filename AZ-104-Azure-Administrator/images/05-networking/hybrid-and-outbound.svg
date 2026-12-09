@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490" role="img" aria-labelledby="t">
+<title id="t">Hybrid connectivity with VPN or ExpressRoute and explicit outbound internet with NAT gateway</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="490" fill="#FFFFFF"/>
+<rect x="30" y="30" width="680" height="430" rx="14" fill="#FFFFFF" stroke="#243A5E" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="46" y="16" width="242.70000000000002" height="28" rx="14" fill="#243A5E"/>
+<text x="167.35000000000002" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="167.35000000000002" dy="0">Hybrid: on-premises ↔ Azure</tspan></text>
+<rect x="55" y="120" width="170" height="200" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="140.0" y="203.92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="140.0" dy="0">On-prem</tspan></text>
+<text x="140.0" y="228.62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="140.0" dy="0">datacenter</tspan></text>
+<text x="140.0" y="247.1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="140.0" dy="0">10.100.0.0/16</tspan></text>
+<rect x="123.0" y="248.0" width="34.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#605E5C" stroke-width="2"/>
+<line x1="129.0" y1="258.0" x2="145.0" y2="258.0" stroke="#605E5C" stroke-width="2"/>
+<circle cx="150.0" cy="258.0" r="2.0" fill="#605E5C"/>
+<line x1="129.0" y1="270.0" x2="145.0" y2="270.0" stroke="#605E5C" stroke-width="2"/>
+<circle cx="150.0" cy="270.0" r="2.0" fill="#605E5C"/>
+<line x1="129.0" y1="282.0" x2="145.0" y2="282.0" stroke="#605E5C" stroke-width="2"/>
+<circle cx="150.0" cy="282.0" r="2.0" fill="#605E5C"/>
+<rect x="480" y="120" width="205" height="200" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="582.5" y="203.92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="582.5" dy="0">Azure VNet</tspan></text>
+<text x="582.5" y="228.62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="582.5" dy="0">GatewaySubnet</tspan></text>
+<text x="582.5" y="247.1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="582.5" dy="0">VPN or ER gateway</tspan></text>
+<path d="M228,150 L476,150" fill="none" stroke="#00786B" stroke-width="3" marker-end="url(#ah-teal)" marker-start="url(#ah-teal)" stroke-linejoin="round"/>
+<text x="352" y="120" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="352" dy="0">Site-to-site VPN</tspan><tspan x="352" dy="1.28em">IPsec over the internet</tspan></text>
+<path d="M228,290 L476,290" fill="none" stroke="#5C2E91" stroke-width="5" marker-end="url(#ah-purple)" marker-start="url(#ah-purple)" stroke-linejoin="round"/>
+<text x="352" y="320" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="352" dy="0">ExpressRoute</tspan><tspan x="352" dy="1.28em">private circuit via provider</tspan></text>
+<text x="370" y="395" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="370" dy="0">Point-to-site VPN: single laptops → Azure</tspan><tspan x="370" dy="1.28em">ExpressRoute: no internet, higher bandwidth &amp; SLA</tspan></text>
+<rect x="740" y="30" width="430" height="430" rx="14" fill="#FFFFFF" stroke="#107C10" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="756" y="16" width="331.8" height="28" rx="14" fill="#107C10"/>
+<text x="921.9" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="921.9" dy="0">Outbound internet from private subnets</tspan></text>
+<rect x="797.0" y="140.0" width="46.0" height="32.0" rx="3.0" fill="#0078D4"/>
+<rect x="801.0" y="144.0" width="38.0" height="24.0" rx="2.0" fill="#FFFFFF" opacity="0.25"/>
+<rect x="816.0" y="172.0" width="8.0" height="6.0" fill="#0078D4"/>
+<rect x="806.0" y="178.0" width="28.0" height="3.0" rx="1" fill="#0078D4"/>
+<text x="820" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="820" dy="0">VM</tspan></text>
+<rect x="900" y="110" width="160" height="100" rx="10" fill="#EAF5EA" stroke="#107C10" stroke-width="2"/>
+<text x="980.0" y="153.22" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#107C10" text-anchor="middle"><tspan x="980.0" dy="0">NAT gateway</tspan></text>
+<text x="980.0" y="176.36999999999998" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="980.0" dy="0">static public IP</tspan></text>
+<path d="M853,160 L896,160" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<circle cx="1120" cy="160" r="26" fill="#FFFFFF" stroke="#0078D4" stroke-width="2.5"/>
+<ellipse cx="1120" cy="160" rx="11.700000000000001" ry="26" fill="none" stroke="#0078D4" stroke-width="2"/>
+<line x1="1094" y1="160" x2="1146" y2="160" stroke="#0078D4" stroke-width="2"/>
+<path d="M1097.38,147.0 H1142.62 M1097.38,173.0 H1142.62" stroke="#0078D4" stroke-width="1.5"/>
+<path d="M1063,160 L1091,160" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<text x="955" y="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="955" dy="0">New VNets: subnets private by default</tspan><tspan x="955" dy="1.28em">(API versions after 31 Mar 2026).</tspan><tspan x="955" dy="1.28em"> </tspan><tspan x="955" dy="1.28em">Explicit outbound options:</tspan><tspan x="955" dy="1.28em">NAT gateway (recommended)</tspan><tspan x="955" dy="1.28em">LB outbound rules · public IP on NIC</tspan><tspan x="955" dy="1.28em">Azure Firewall via UDR</tspan></text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t">
+<title id="t">Azure Policy: definition, initiative, assignment, evaluation and compliance with effects</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<rect x="20" y="50" width="200" height="170" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="120.0" y="108.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="120.0" dy="0">Definition</tspan></text>
+<text x="120.0" y="134.55" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="120.0" dy="0">if: condition</tspan></text>
+<text x="120.0" y="154.35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="120.0" dy="0">then: effect</tspan></text>
+<text x="120.0" y="174.15" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="120.0" dy="0">e.g. Require tag Env</tspan></text>
+<rect x="250" y="50" width="200" height="170" rx="10" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<text x="350.0" y="108.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#00786B" text-anchor="middle"><tspan x="350.0" dy="0">Initiative</tspan></text>
+<text x="350.0" y="134.55" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="350.0" dy="0">Bundle of</tspan></text>
+<text x="350.0" y="154.35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="350.0" dy="0">definitions</tspan></text>
+<text x="350.0" y="174.15" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="350.0" dy="0">e.g. Lab baseline</tspan></text>
+<rect x="480" y="50" width="220" height="170" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="590.0" y="108.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="590.0" dy="0">Assignment</tspan></text>
+<text x="590.0" y="134.55" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="590.0" dy="0">Scope: MG / sub / RG</tspan></text>
+<text x="590.0" y="154.35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="590.0" dy="0">Parameters</tspan></text>
+<text x="590.0" y="174.15" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="590.0" dy="0">Exclusions</tspan></text>
+<rect x="730" y="50" width="200" height="170" rx="10" fill="#E9EDF4" stroke="#243A5E" stroke-width="2"/>
+<text x="830.0" y="108.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#243A5E" text-anchor="middle"><tspan x="830.0" dy="0">Evaluation</tspan></text>
+<text x="830.0" y="134.55" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="830.0" dy="0">On create/update</tspan></text>
+<text x="830.0" y="154.35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="830.0" dy="0">+ full scan about</tspan></text>
+<text x="830.0" y="174.15" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="830.0" dy="0">every 24 hours</tspan></text>
+<rect x="960" y="50" width="220" height="170" rx="10" fill="#EAF5EA" stroke="#107C10" stroke-width="2"/>
+<text x="1070.0" y="108.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#107C10" text-anchor="middle"><tspan x="1070.0" dy="0">Compliance</tspan></text>
+<text x="1070.0" y="134.55" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1070.0" dy="0">Compliant / Non-compliant</tspan></text>
+<text x="1070.0" y="154.35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1070.0" dy="0">Remediation task</tspan></text>
+<text x="1070.0" y="174.15" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="1070.0" dy="0">(Modify, DINE)</tspan></text>
+<path d="M222,135 L247,135" fill="none" stroke="#605E5C" stroke-width="3" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<path d="M452,135 L477,135" fill="none" stroke="#605E5C" stroke-width="3" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<path d="M702,135 L727,135" fill="none" stroke="#605E5C" stroke-width="3" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<path d="M932,135 L957,135" fill="none" stroke="#605E5C" stroke-width="3" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<path d="M120,222 L120,250 L590,250 L590,224" fill="none" stroke="#00786B" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah-teal)" stroke-linejoin="round"/>
+<text x="355" y="268" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#00786B" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="355" dy="0">or assign a single definition directly</tspan></text>
+<text x="30" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="30" dy="0">Effects</tspan></text>
+<rect x="130.0" y="308.0" width="63.6" height="30" rx="15.0" fill="#C50F1F" stroke="#C50F1F" stroke-width="1.5"/>
+<text x="161.8" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="161.8" dy="0">Deny</tspan></text>
+<rect x="205.6" y="308.0" width="72.0" height="30" rx="15.0" fill="#8A6100" stroke="#8A6100" stroke-width="1.5"/>
+<text x="241.6" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="241.6" dy="0">Audit</tspan></text>
+<rect x="289.6" y="308.0" width="164.4" height="30" rx="15.0" fill="#8A6100" stroke="#8A6100" stroke-width="1.5"/>
+<text x="371.8" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="371.8" dy="0">AuditIfNotExists</tspan></text>
+<rect x="466.0" y="308.0" width="80.4" height="30" rx="15.0" fill="#0078D4" stroke="#0078D4" stroke-width="1.5"/>
+<text x="506.2" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="506.2" dy="0">Append</tspan></text>
+<rect x="558.4" y="308.0" width="80.4" height="30" rx="15.0" fill="#0078D4" stroke="#0078D4" stroke-width="1.5"/>
+<text x="598.6" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="598.6" dy="0">Modify</tspan></text>
+<rect x="650.8" y="308.0" width="172.8" height="30" rx="15.0" fill="#00786B" stroke="#00786B" stroke-width="1.5"/>
+<text x="737.1999999999999" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="737.1999999999999" dy="0">DeployIfNotExists</tspan></text>
+<rect x="835.5999999999999" y="308.0" width="97.2" height="30" rx="15.0" fill="#605E5C" stroke="#605E5C" stroke-width="1.5"/>
+<text x="884.1999999999999" y="328.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="884.1999999999999" dy="0">Disabled</tspan></text>
+<rect x="30" y="370" width="1140" height="80" rx="10" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="600.0" y="407.08" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="600.0" dy="0">Deny blocks the request  ·  Audit only reports  ·  Modify / DeployIfNotExists fix resources</tspan></text>
+<text x="600.0" y="428.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="600.0" dy="0">and need a managed identity on the assignment to run remediation</tspan></text>
+</svg>

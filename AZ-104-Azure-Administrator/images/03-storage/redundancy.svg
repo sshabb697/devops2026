@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t">
+<title id="t">Storage redundancy options LRS, ZRS, GRS and GZRS compared</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="560" fill="#FFFFFF"/>
+<text x="410" y="26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="410" dy="0">Primary region</tspan></text>
+<text x="770" y="26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#605E5C" text-anchor="middle"><tspan x="770" dy="0">Secondary (paired) region</tspan></text>
+<rect x="30" y="40" width="170" height="100" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="115.0" y="85.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">LRS</tspan></text>
+<text x="115.0" y="112.66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">Locally redundant</tspan></text>
+<rect x="230" y="40" width="360" height="100" rx="10" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="330" y="52" width="160" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="410" y="70" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="410" dy="0">one datacenter</tspan></text>
+<path d="M359.0,86.0 L359.0,114.0 A11.0,3.6666666666666665 0 0 0 381.0,114.0 L381.0,86.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="370" cy="86.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<path d="M399.0,86.0 L399.0,114.0 A11.0,3.6666666666666665 0 0 0 421.0,114.0 L421.0,86.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="410" cy="86.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<path d="M439.0,86.0 L439.0,114.0 A11.0,3.6666666666666665 0 0 0 461.0,114.0 L461.0,86.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="450" cy="86.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<text x="910" y="82" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="910" dy="0">3 copies</tspan></text>
+<text x="910" y="110" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="910" dy="0">survives drive or rack failure</tspan></text>
+<rect x="30" y="158" width="170" height="100" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="115.0" y="203.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">ZRS</tspan></text>
+<text x="115.0" y="230.66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">Zone redundant</tspan></text>
+<rect x="230" y="158" width="360" height="100" rx="10" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="245" y="170" width="100" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="295" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="295" dy="0">zone 1</tspan></text>
+<path d="M284.0,204.0 L284.0,232.0 A11.0,3.6666666666666665 0 0 0 306.0,232.0 L306.0,204.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="295" cy="204.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<rect x="360" y="170" width="100" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="410" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="410" dy="0">zone 2</tspan></text>
+<path d="M399.0,204.0 L399.0,232.0 A11.0,3.6666666666666665 0 0 0 421.0,232.0 L421.0,204.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="410" cy="204.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<rect x="475" y="170" width="100" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="525" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="525" dy="0">zone 3</tspan></text>
+<path d="M514.0,204.0 L514.0,232.0 A11.0,3.6666666666666665 0 0 0 536.0,232.0 L536.0,204.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="525" cy="204.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<text x="910" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="910" dy="0">3 copies</tspan></text>
+<text x="910" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="910" dy="0">survives a zone (datacenter) outage</tspan></text>
+<rect x="30" y="276" width="170" height="100" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="115.0" y="321.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">GRS</tspan></text>
+<text x="115.0" y="348.66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">Geo redundant</tspan></text>
+<rect x="230" y="276" width="360" height="100" rx="10" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="330" y="288" width="160" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="410" y="306" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="410" dy="0">one datacenter</tspan></text>
+<path d="M359.0,322.0 L359.0,350.0 A11.0,3.6666666666666665 0 0 0 381.0,350.0 L381.0,322.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="370" cy="322.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<path d="M399.0,322.0 L399.0,350.0 A11.0,3.6666666666666665 0 0 0 421.0,350.0 L421.0,322.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="410" cy="322.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<path d="M439.0,322.0 L439.0,350.0 A11.0,3.6666666666666665 0 0 0 461.0,350.0 L461.0,322.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="450" cy="322.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<path d="M593,326 L657,326" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<text x="625" y="316" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="625" dy="0">async</tspan></text>
+<rect x="660" y="276" width="220" height="100" rx="10" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="690" y="288" width="160" height="76" rx="8" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="770" y="306" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="770" dy="0">one datacenter</tspan></text>
+<path d="M719.0,322.0 L719.0,350.0 A11.0,3.6666666666666665 0 0 0 741.0,350.0 L741.0,322.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="730" cy="322.0" rx="11.0" ry="3.6666666666666665" fill="#605E5C"/>
+<path d="M759.0,322.0 L759.0,350.0 A11.0,3.6666666666666665 0 0 0 781.0,350.0 L781.0,322.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="770" cy="322.0" rx="11.0" ry="3.6666666666666665" fill="#605E5C"/>
+<path d="M799.0,322.0 L799.0,350.0 A11.0,3.6666666666666665 0 0 0 821.0,350.0 L821.0,322.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="810" cy="322.0" rx="11.0" ry="3.6666666666666665" fill="#605E5C"/>
+<text x="910" y="318" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="910" dy="0">6 copies</tspan></text>
+<text x="910" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="910" dy="0">survives a regional outage*</tspan></text>
+<rect x="30" y="394" width="170" height="100" rx="10" fill="#243A5E" stroke="#243A5E" stroke-width="2"/>
+<text x="115.0" y="439.56" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">GZRS</tspan></text>
+<text x="115.0" y="466.66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="115.0" dy="0">Geo-zone redundant</tspan></text>
+<rect x="230" y="394" width="360" height="100" rx="10" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="245" y="406" width="100" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="295" y="424" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="295" dy="0">zone 1</tspan></text>
+<path d="M284.0,440.0 L284.0,468.0 A11.0,3.6666666666666665 0 0 0 306.0,468.0 L306.0,440.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="295" cy="440.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<rect x="360" y="406" width="100" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="410" y="424" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="410" dy="0">zone 2</tspan></text>
+<path d="M399.0,440.0 L399.0,468.0 A11.0,3.6666666666666665 0 0 0 421.0,468.0 L421.0,440.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="410" cy="440.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<rect x="475" y="406" width="100" height="76" rx="8" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="525" y="424" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0078D4" text-anchor="middle"><tspan x="525" dy="0">zone 3</tspan></text>
+<path d="M514.0,440.0 L514.0,468.0 A11.0,3.6666666666666665 0 0 0 536.0,468.0 L536.0,440.0" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<ellipse cx="525" cy="440.0" rx="11.0" ry="3.6666666666666665" fill="#0078D4"/>
+<path d="M593,444 L657,444" fill="none" stroke="#605E5C" stroke-width="2.5" marker-end="url(#ah-gray)" stroke-linejoin="round"/>
+<text x="625" y="434" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"><tspan x="625" dy="0">async</tspan></text>
+<rect x="660" y="394" width="220" height="100" rx="10" fill="#FFFFFF" stroke="#605E5C" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="690" y="406" width="160" height="76" rx="8" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<text x="770" y="424" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="770" dy="0">one datacenter</tspan></text>
+<path d="M719.0,440.0 L719.0,468.0 A11.0,3.6666666666666665 0 0 0 741.0,468.0 L741.0,440.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="730" cy="440.0" rx="11.0" ry="3.6666666666666665" fill="#605E5C"/>
+<path d="M759.0,440.0 L759.0,468.0 A11.0,3.6666666666666665 0 0 0 781.0,468.0 L781.0,440.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="770" cy="440.0" rx="11.0" ry="3.6666666666666665" fill="#605E5C"/>
+<path d="M799.0,440.0 L799.0,468.0 A11.0,3.6666666666666665 0 0 0 821.0,468.0 L821.0,440.0" fill="#F5F4F3" stroke="#605E5C" stroke-width="2"/>
+<ellipse cx="810" cy="440.0" rx="11.0" ry="3.6666666666666665" fill="#605E5C"/>
+<text x="910" y="436" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#201F1E" text-anchor="start"><tspan x="910" dy="0">6 copies</tspan></text>
+<text x="910" y="464" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#323130" text-anchor="start"><tspan x="910" dy="0">survives zone + regional outage*</tspan></text>
+<text x="600" y="540" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">* Read the secondary only with RA-GRS / RA-GZRS or after failover.  Archive tier: LRS, GRS, RA-GRS only.</tspan></text>
+</svg>

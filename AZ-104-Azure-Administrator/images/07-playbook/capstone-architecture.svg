@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="t">
+<title id="t">Capstone lab architecture in one resource group</title>
+<defs><marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078D4"/></marker><marker id="ah-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#243A5E"/></marker><marker id="ah-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00786B"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#107C10"/></marker><marker id="ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C50F1F"/></marker><marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C04E0C"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C2E91"/></marker><marker id="ah-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#605E5C"/></marker><marker id="ah-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A6100"/></marker></defs>
+<rect width="1200" height="540" fill="#FFFFFF"/>
+<rect x="30" y="30" width="1140" height="490" rx="14" fill="#FFFFFF" stroke="#243A5E" stroke-width="2"/>
+<rect x="46" y="16" width="388.5" height="28" rx="14" fill="#243A5E"/>
+<text x="240.25" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="240.25" dy="0">rg-lab-&lt;you&gt;   ·   tags: Owner=&lt;you&gt;  Env=Lab</tspan></text>
+<rect x="60" y="80" width="620" height="310" rx="14" fill="#FFFFFF" stroke="#0078D4" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="76" y="66" width="226.5" height="28" rx="14" fill="#0078D4"/>
+<text x="189.25" y="85" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="189.25" dy="0">vnet-lab  ·  10.10.0.0/16</tspan></text>
+<rect x="85" y="120" width="280" height="240" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="101" y="106" width="164.4" height="28" rx="14" fill="#00786B"/>
+<text x="183.2" y="125" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="183.2" dy="0">snet-app  +  nsg-app</tspan></text>
+<rect x="199.7" y="183.0" width="50.6" height="35.2" rx="3.3000000000000003" fill="#0078D4"/>
+<rect x="204.1" y="187.4" width="41.8" height="26.400000000000002" rx="2.2" fill="#FFFFFF" opacity="0.25"/>
+<rect x="220.6" y="218.2" width="8.8" height="6.6000000000000005" fill="#0078D4"/>
+<rect x="209.6" y="224.79999999999998" width="30.800000000000004" height="3.3000000000000003" rx="1" fill="#0078D4"/>
+<text x="225" y="255" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="225" dy="0">vm-web  or  App Service</tspan><tspan x="225" dy="1.28em">(VNet integration)</tspan></text>
+<text x="225" y="320" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#605E5C" text-anchor="middle"><tspan x="225" dy="0">SSH only via Bastion / your IP</tspan></text>
+<rect x="385" y="120" width="270" height="240" rx="14" fill="#FFFFFF" stroke="#00786B" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="401" y="106" width="87.18" height="28" rx="14" fill="#00786B"/>
+<text x="444.59000000000003" y="125" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="444.59000000000003" dy="0">snet-data</tspan></text>
+<path d="M505.0,191.0 L505.0,229.0 A15.0,5.0 0 0 0 535.0,229.0 L535.0,191.0" fill="#E5F4F2" stroke="#00786B" stroke-width="2"/>
+<ellipse cx="520" cy="191.0" rx="15.0" ry="5.0" fill="#00786B"/>
+<text x="520" y="260" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#201F1E" text-anchor="middle"><tspan x="520" dy="0">private endpoint</tspan><tspan x="520" dy="1.28em">10.10.2.4</tspan></text>
+<rect x="720" y="80" width="420" height="95" rx="10" fill="#EFF6FC" stroke="#0078D4" stroke-width="2"/>
+<text x="930.0" y="120.66000000000001" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0078D4" text-anchor="middle"><tspan x="930.0" dy="0">Storage account</tspan></text>
+<text x="930.0" y="145.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="930.0" dy="0">private container · public access off</tspan></text>
+<path d="M553,205 L700,205 L700,128 L716,128" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#ah-green)" stroke-linejoin="round"/>
+<rect x="720" y="195" width="420" height="95" rx="10" fill="#FDF1E8" stroke="#C04E0C" stroke-width="2"/>
+<text x="930.0" y="235.66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#C04E0C" text-anchor="middle"><tspan x="930.0" dy="0">Log Analytics + alert rule</tspan></text>
+<text x="930.0" y="260.36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="930.0" dy="0">CPU &gt; 80% or availability → action group (email)</tspan></text>
+<rect x="720" y="310" width="420" height="80" rx="10" fill="#F3EEF9" stroke="#5C2E91" stroke-width="2"/>
+<text x="930.0" y="343.15999999999997" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#5C2E91" text-anchor="middle"><tspan x="930.0" dy="0">Recovery Services vault</tspan></text>
+<text x="930.0" y="367.86" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#323130" text-anchor="middle"><tspan x="930.0" dy="0">daily VM backup policy</tspan></text>
+<rect x="45.0" y="424.0" width="250" height="32" rx="16.0" fill="#8A6100" stroke="#8A6100" stroke-width="1.5"/>
+<text x="170" y="445.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="170" dy="0">Budget alert</tspan></text>
+<rect x="325.0" y="424.0" width="250" height="32" rx="16.0" fill="#C04E0C" stroke="#C04E0C" stroke-width="1.5"/>
+<text x="450" y="445.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="450" dy="0">Lock: CanNotDelete</tspan></text>
+<rect x="605.0" y="424.0" width="250" height="32" rx="16.0" fill="#00786B" stroke="#00786B" stroke-width="1.5"/>
+<text x="730" y="445.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="730" dy="0">Policy: require tag Env</tspan></text>
+<rect x="885.0" y="424.0" width="250" height="32" rx="16.0" fill="#C50F1F" stroke="#C50F1F" stroke-width="1.5"/>
+<text x="1010" y="445.76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="1010" dy="0">Delete RG when done</tspan></text>
+<text x="600" y="495" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#605E5C" text-anchor="middle"><tspan x="600" dy="0">Build it, break it, fix it with the troubleshooting ladder — then delete the whole RG.</tspan></text>
+</svg>
